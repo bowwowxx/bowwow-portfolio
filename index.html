@@ -261,13 +261,13 @@ put('speed',[
  ['Muse Glimmer 1.5 30B','目前主力，一般回覆',36,'26–36',1]
 ].map(([n,d,v,t,now])=>`<li class="${now?'now':''}"><div><strong>${n}</strong><small>${d}</small></div><div class="track"><div class="bar"><i style="width:${v/116.6*100}%;flex:none"></i>${t}</div></div></li>`));
 put('list',[
- ['小白 AI 鬧鐘','手錶每天早上用不同的台詞叫你起床。','ESP32'],
- ['Bowwow Agent','自己寫的命令列 Agent，地端和雲端模型一鍵切換，也能無人值守跑流程。','Agent'],
- ['AI 喵桌面版','會聽、會說、會動的 Live2D 桌面夥伴。','桌面'],
- ['AI 戀愛小遊戲','從一句早安開始的短篇互動故事，畫面全用 ComfyUI 生成。<a href="https://bowwowxx.github.io/miao-game/">線上玩</a>','遊戲'],
- ['持誦','陪你慢慢把經文背起來，不催不趕。','網頁'],
- ['Hermes + REA + Ghidra','讓地端 AI 自己呼叫工具，不到一分鐘還原 Go 測試程式的密碼邏輯。','逆向工程'],
- ['Laya 與 CLM 前置分類','執行指令前先判斷意圖和風險。有用，但不是非掛不可。','Agent']
+ ['<a href="more.html#alarm">小白 AI 鬧鐘</a>','手錶每天早上用不同的台詞叫你起床。','ESP32'],
+ ['<a href="more.html#agent">Bowwow Agent</a>','自己寫的命令列 Agent，地端和雲端模型一鍵切換，也能無人值守跑流程。','Agent'],
+ ['<a href="more.html#cat">AI 喵桌面版</a>','會聽、會說、會動的 Live2D 桌面夥伴。','桌面'],
+ ['<a href="more.html#game">AI 戀愛小遊戲</a>','從一句早安開始的短篇互動故事，畫面全用 ComfyUI 生成。<a href="https://bowwowxx.github.io/miao-game/">線上玩</a>','遊戲'],
+ ['<a href="more.html#chisong">持誦</a>','陪你慢慢把經文背起來，不催不趕。<a href="https://bowwowxx.github.io/chisong/">線上用</a>','網頁'],
+ ['<a href="more.html#rea">Hermes + REA + Ghidra</a>','讓地端 AI 自己呼叫工具，不到一分鐘還原 Go 測試程式的密碼邏輯。','逆向工程'],
+ ['<a href="more.html#laya">Laya 與 CLM 前置分類</a>','執行指令前先判斷意圖和風險。有用，但不是非掛不可。','Agent']
 ].map(([n,d,k])=>`<li><h3>${n}</h3><p>${d}</p><span>${k}</span></li>`));
 put('years',[
  ['2010','噗浪機器人','用 Python 寫的自動發噗機。','https://dotblogs.com.tw/bowwowxx/2010/12/21/20283'],
