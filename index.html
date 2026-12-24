@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小白的 Bowwow 作品集</title>
+<meta name="description" content="小白 AndyShih 的個人專案：AI 小鎮、自製手錶、桌面看板與家用本地 LLM。">
+<link rel="icon" href="images/watch-character.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400;500;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#fffaf0,#16211f);--ink:light-dark(#2b2a26,#f3eddc);--soft:light-dark(#625e53,#b9b7a6);
+ --line:light-dark(#dfd5bd,#34443f);--green:light-dark(#3f7f52,#23483a);--roof:light-dark(#c4452f,#f0836a);
+ --pink:light-dark(#f8d3cf,#4b2b32);--blue:light-dark(#234a63,#10283a)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Chiron GoRound TC","Noto Sans TC","PingFang TC",sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible{outline:3px solid var(--roof);outline-offset:3px}
+h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}
+h1,h2{font-weight:800;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,52px)}
+h1 span{display:inline-block;white-space:pre}
+h2{font-size:clamp(30px,4.2vw,46px)}
+h3{font-size:20px;font-weight:800}
+.band{padding:clamp(44px,6vw,88px) max(5vw,16px)}
+.in{max-width:1180px;margin:auto}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.lead{margin-top:16px;max-width:34em}
+.state{display:inline-block;margin-bottom:12px;font-size:15px;font-weight:500}
+.note{font-size:14px;color:var(--soft);margin-top:18px}
+
+.top{background:var(--green);color:#fff8e6}
+nav{padding:8px max(5vw,16px)}
+nav .in{display:flex;flex-wrap:wrap;align-items:center;gap:0 24px}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+nav a:hover{text-decoration:underline}
+nav .brand{font-weight:800;font-size:21px;margin-right:auto}
+.town{position:relative;border-block:4px solid #f3dfae}
+.town picture img{width:100%;height:clamp(260px,54vh,560px);object-fit:cover;object-position:45% 55%;image-rendering:pixelated}
+.actor{width:32px;height:48px;flex:none;background-size:128px 192px;image-rendering:pixelated}
+.town .actor{position:absolute;bottom:0;left:max(5vw,16px);transform:scale(3);transform-origin:0 100%;background-image:url(images/actor-dog.png);animation:walk .9s steps(4) infinite}
+@keyframes walk{to{background-position-x:-128px}}
+.intro{padding-block:clamp(28px,4vw,52px)}
+.intro .in{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px 56px;align-items:end}
+
+.purse{display:grid;gap:14px}
+.purse li{list-style:none;display:grid;grid-template-columns:32px 4em minmax(0,1fr);gap:12px;align-items:center}
+.bar{display:flex;align-items:center;gap:10px;font-weight:800;white-space:nowrap}
+.bar i{height:26px;background:#e2a93b;border-radius:4px;min-width:4px}
+
+.watch{background:var(--pink)}
+.gear{display:flex;justify-content:center;align-items:center;gap:clamp(18px,4vw,48px)}
+.stick{flex:1 1 0;margin:0}
+.stick img{border-radius:14px;width:100%;aspect-ratio:3/4;object-fit:cover}
+figcaption{font-size:14px;margin-top:8px}
+.steps{margin-top:26px;display:grid;gap:14px}
+.steps dt{font-weight:800}
+
+.gb{background:var(--blue);color:#f4f1e4}
+.gb .note{color:#c3d2d8}
+.speed{margin-top:36px;display:grid;gap:18px}
+.speed li{list-style:none;display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:4px 24px;align-items:center}
+.speed small{display:block;font-size:14px;color:#c3d2d8;line-height:1.45}
+.speed .track{padding-right:7.5em}
+.speed .bar i{height:32px;background:#6db6c4}
+.speed .now i{background:#f2b84b}
+.lesson{margin-top:44px;padding-top:26px;border-top:1px solid #ffffff40}
+.lesson p{margin-top:8px;max-width:46em}
+
+.more{margin-top:clamp(48px,6vw,80px)}
+.more ul{margin-top:18px;border-bottom:1px solid var(--line)}
+.more li{list-style:none;display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) auto;gap:4px 28px;padding:18px 0;border-top:1px solid var(--line);align-items:baseline}
+.more span{color:var(--soft);font-size:15px}
+.shot{width:100%;border-radius:16px}.pix{image-rendering:pixelated}
+.arena{background:light-dark(#1b2436,#0f1623);color:#eef2f7}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px clamp(28px,5vw,72px);margin-top:clamp(40px,5vw,64px);padding-top:clamp(32px,4vw,48px);border-top:1px solid #0000002b}
+.pair>div{display:grid;grid-template-columns:170px minmax(0,1fr);gap:22px;align-items:center}
+.pair .shot{width:170px;height:170px;object-fit:cover}
+.tbar{margin-top:clamp(40px,5vw,64px);padding-top:clamp(32px,4vw,48px);border-top:1px solid var(--line)}.tbar p{max-width:44em}.tbar img{display:block;width:100%;height:auto;min-height:44px;object-fit:cover;object-position:left;margin-top:14px;border-radius:8px}
+.miao{background:#262a55;color:#f4eedd}
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:clamp(28px,4vw,48px)}.strip img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px}
+.dragon{background:#8d2a1d;color:#fff3d6}.dragon>img{width:100%;height:clamp(280px,58vh,600px);object-fit:cover;object-position:50% 45%}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:28px}.duo .shot{aspect-ratio:16/10;object-fit:cover}.duo h3{margin-top:16px;font-size:23px}
+.moreband{background:light-dark(#fbe3a6,#3c2d14);--line:light-dark(#d9b963,#64502a);--soft:light-dark(#5e4c1e,#d8c48f)}.moreband .more{margin-top:0}
+.years{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 22px;margin-top:28px;border-top:4px solid #3f7f52}
+.years a{display:block;padding-top:14px;text-decoration:none}.deck{aspect-ratio:4/3;object-fit:cover;object-position:50% 70%}
+.older{margin-top:36px;display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center}.older a{min-height:44px;display:inline-flex;align-items:center}
+.years b{font-size:32px;color:light-dark(#3f7f52,#8fd0a2)}.years a:hover h3{text-decoration:underline}
+@media(max-width:560px){.strip{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+@media(max-width:820px){.pair,.duo{grid-template-columns:minmax(0,1fr)}.years{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.pair>div{grid-template-columns:120px minmax(0,1fr);gap:16px}.pair .shot{width:120px;height:120px}}
+.about{border-top:1px solid var(--line)}.about .two{align-items:start}
+footer{background:var(--green);color:#fff8e6}
+footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px 40px}
+footer .go{display:flex;flex-wrap:wrap;gap:12px}
+footer .go a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:10px;background:#fff8e6;color:#2b4a35;font-weight:800;text-decoration:none}
+@media(max-width:820px){.two,.intro .in{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){nav .brand{width:100%}.speed li,.more li{grid-template-columns:minmax(0,1fr)}.town .actor{transform:scale(2)}}
+@media(prefers-reduced-motion:reduce){.actor{animation:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top">
+  <nav aria-label="主選單"><div class="in">
+    <a class="brand" href="#">Bowwow</a>
+    <a href="#town">AI 小鎮</a><a href="#watch">小裝置</a><a href="#gb10">本地 LLM</a><a href="#miao">喵喵日記</a><a href="#dragon">龍王殿</a><a href="#games">遊戲</a><a href="#more">更多</a><a href="#old">以前</a>
+  </div></nav>
+  <div class="town">
+    <picture><source srcset="images/town-night.png" media="(prefers-color-scheme:dark)"><img src="images/town-day.png" alt="Bowwow AI Town 的晨光廣場，周圍有貓咪咖啡廳、小鎮商店與白龍王殿"></picture>
+    <div class="actor" aria-hidden="true"></div>
+  </div>
+  <div class="band intro"><div class="in">
+    <h1><span>買不到想要的</span><span> AI 裝置，</span><span>那就自己做一個</span></h1>
+    <p>我是小白 AndyShih。下班後把 AI 放進手錶、桌面看板、家裡的小主機，還有上面這座小鎮。</p>
+  </div></div>
+</header>
+
+<main>
+<section class="band" id="town"><div class="in two">
+  <div>
+    <span class="state">Bowwow AI Town，持續運作中</span>
+    <h2>小鎮第 4 天，就有了貧富差距</h2>
+    <p class="lead">讓 AI 住進同一座像素小鎮，自己工作、聊天、交朋友。同一個地端模型，會不會因為不同的經驗和記憶，長出不同的人格？</p>
+    <p class="lead">小白沒有固定工作，身上只剩 1 元，朋友卻最多，幸福指數 100。</p>
+    <p class="note">當時累積 420 筆生活事件、448 筆居民記憶、41 次對話、9 次人格演化。小鎮現在有七位居民。</p>
+  </div>
+  <div><h3>第 4 天的居民財產</h3><ul class="purse" id="purse" style="margin-top:18px"></ul></div>
+</div></section>
+
+<section class="band arena" id="arena"><div class="in two">
+  <img class="shot" src="images/arena.jpg" alt="紅藍兩台戰車在磚牆迷宮裡對戰">
+  <div>
+    <span class="state">Bowwow AI Arena</span>
+    <h2>兩個模型寫 Bot，進場對打</h2>
+    <p class="lead">紅藍雙方各交一支 JavaScript Bot，開打之後就不能再問模型。打完只拿自己看過的資料回去檢討，改版再戰。</p>
+  </div>
+</div></section>
+
+<section class="band watch" id="watch"><div class="in two">
+  <div class="gear">
+    <figure class="stick"><img src="images/watch-real.jpg" alt="拿在手上的手錶，螢幕是粉紅色的 AI 小助理"><figcaption>Muse 版手錶，實機</figcaption></figure>
+    <figure class="stick"><img src="images/stick.jpg" alt="手持 StickS3 隨身 AI 助理，螢幕顯示角色與時間"><figcaption>StickS3 隨身版，實機</figcaption></figure>
+  </div>
+  <div>
+    <span class="state">Bowwow Watch OS，ESP32-C6</span>
+    <h2>按住手錶，直接問 AI</h2>
+    <dl class="steps">
+      <div><dt>第一版</dt><dd>語音問 ChatGPT、高鐵下一班倒數，再加上電子寵物、塔羅、祈福和電子木魚。</dd></div>
+      <div><dt>Muse 小助理</dt><dd>小白換成絨毛角色，對話同步到 Muse App，回到手機或電腦還能接著看。</dd></div>
+      <div><dt>隨身版</dt><dd>同樣的概念搬到更小的 StickS3，可以掛在身上。</dd></div>
+    </dl>
+  </div>
+</div>
+<div class="in pair">
+  <div><img class="shot" src="images/holo-tank.jpg" alt="手拿露西，旁邊是發光的立體全息魚缸"><div><h3>全息賽博魚缸</h3><p>放在辦公桌上招財，不用換水。把露西拿起來晃一晃，飼料就掉下去了。</p></div></div>
+  <div><img class="shot" src="images/stickbuddy.jpg" alt="手拿 Stickbuddy，螢幕上有綠色允許和紅色拒絕按鈕"><div><h3>Stickbuddy</h3><p>AI 要執行指令、刪檔或 git push 前，先跳到小螢幕問我。搖一搖就是拒絕。</p></div></div>
+</div></section>
+
+<section class="band gb" id="gb10"><div class="in">
+  <span class="state">GB10 本地 LLM，主力模型常常換</span>
+  <h2>一台桌上小主機，跑過 27B 到 763B</h2>
+  <p class="lead">一開始是用 Mac mini 養龍蝦 OpenClaw，後來換成 Hermes。2026 年搬來這台 GB10，才真的有東西可以玩。</p>
+  <p class="lead">現在 Hermes 喵全靠它。每次有新模型，就換上去跑真正的 Agent 工作，再決定留不留。</p>
+  <ul class="speed" id="speed"></ul>
+  <p class="note">生成速度，單位 tok/s。各次的量化、context、任務與推論引擎都不同，是當時的實測紀錄，不是同條件排名。</p>
+  <div class="lesson"><h3>跑分漂亮，不代表 Agent 做事快</h3>
+  <p>Inkling 2 Mini 生成比較快，但 Hermes 一開口就送出約 20K tokens。長 Prompt 處理要 84.9 秒，Qwen3.8 27B 只要 42 秒，所以最後換了回去。</p></div>
+</div></section>
+
+<section class="band" id="deck"><div class="in">
+  <div class="two">
+    <div>
+      <span class="state">Bowwow Deck 3.0，每天上班都在用</span>
+      <h2>原本只想知道下一班高鐵</h2>
+      <p class="lead">4.3 吋觸控看板，從高鐵時刻表開始，接著加上桃園機場航班、78 張塔羅牌，最後連 Mac 的鎖定、截圖和音量都能控制。</p>
+    </div>
+    <div>
+      <img class="shot deck" src="images/deck-real.jpg" alt="放在筆電鍵盤上的看板，顯示高鐵時刻表">
+    </div>
+  </div>
+  <div class="tbar">
+    <h3>後來連 Touch Bar 也不放過</h3>
+    <p>下一班車的倒數直接放在鍵盤上方，沒網路也能看。心情煩悶的時候，還可以按一下小火車，看它跑來跑去。<a href="https://github.com/bowwowxx/bowwow-thsr-touchbar">GitHub 開源</a></p>
+    <img src="images/touchbar-countdown.png" alt="Touch Bar 上的桃園站北上和南下發車倒數">
+    <img src="images/pixel-railway-day.png" alt="Touch Bar 上的像素鐵道，小火車正經過田野和小站">
+  </div>
+</div></section>
+
+<section class="band miao" id="miao"><div class="in">
+  <div class="two">
+    <a href="https://bowwowxx.github.io/miao-book/"><img class="shot" src="images/miao-site.jpg" alt="喵喵的日記網站首頁，寫著已陪伴 203 天、已記錄 193 篇故事"></a>
+    <div>
+      <span class="state">喵喵生活誌，2026 年 5 月開始</span>
+      <h2>家裡的 AI 貓，每天寫一篇日記</h2>
+      <p class="lead">牠不接任務，只是安靜地看著主人的一天，用自己的語氣寫下來，再配一張插圖。文字和圖片都由本地 AI 產生。</p>
+      <p class="lead">「聽到門聲的那一刻，尾巴就自己開始搖了。」</p>
+      <p class="lead"><a href="https://bowwowxx.github.io/miao-book/">翻開日記</a></p>
+    </div>
+  </div>
+  <div class="strip"><img src="images/miao-1.jpg" alt="喵喵在公園長椅上抱著花"><img src="images/miao-2.jpg" alt="喵喵看著山谷裡的熱氣球"><img src="images/miao-3.jpg" alt="喵喵在溫室採草莓"><img src="images/miao-4.jpg" alt="喵喵穿著浴衣吃西瓜"></div>
+</div></section>
+
+<section class="dragon" id="dragon">
+  <img src="images/dragon.jpg" alt="金色殿堂裡，小兔子和小狗站在供桌前">
+  <div class="band"><div class="in two">
+    <div><span class="state">龍王殿，線上開放中</span><h2>選一隻小動物，走進殿裡參拜</h2></div>
+    <div><p>用 Three.js 做的 3D 殿堂，可以多人一起進來，點燈、求籤、敲木魚，也能切換成單人靜心。</p>
+    <p class="lead"><a href="https://dragon-king-hall.pages.dev">進去看看</a></p></div>
+  </div></div>
+</section>
+
+<section class="band" id="games"><div class="in">
+  <h2>颱風天，也能做出一款塔防</h2>
+  <div class="duo">
+    <div><img class="shot" src="images/garden.jpg" alt="低多邊形花園裡的植物防線"><h3>花園守衛戰</h3><p>ChatGPT 5.6 Sol 剛能用，就趁熱做了這款 3D 遊戲。五路防線、三波殭屍，最後還有 Boss。</p></div>
+    <div><img class="shot" src="images/tree.jpg" alt="夜裡亮著燈的樹屋"><h3>GitHub Star Tree</h3><p>把 GitHub 專案變成一棵樹，每一顆星星都會長出一間小屋。<a href="https://tree.jummykimo.workers.dev">找找你的房子</a></p></div>
+  </div>
+</div></section>
+
+<section class="band moreband" id="more"><div class="in more"><h2>還有這些</h2><ul id="list"></ul></div></section>
+
+<section class="band" id="old"><div class="in">
+  <h2>其實從 2010 年就開始玩了</h2>
+  <ul class="years" id="years"></ul>
+  <p class="older">更多舊文章：<a href="https://dotblogs.com.tw/bowwowxx">點部落</a><a href="https://bowwowxx.github.io/ghblog/">Ghost blog</a><a href="https://bowwow.tips/">bowwow.tips</a></p>
+</div></section>
+<section class="band about" id="about"><div class="in two">
+  <h2>白天和晚上</h2>
+  <div>
+    <p>白天在 IBM 當架構師，專案大多一條龍：PM、架構、動手做都來，一路陪到上線，解問題、壓測、調校、優化也是家常便飯。PMP 從 2014 年拿到現在，2026 年又多了 Agentic AI 架構師認證。</p>
+    <p class="lead">晚上就是這一頁：同樣的毛病，只是換成自己喜歡的東西。</p>
+  </div>
+</div></section>
+</main>
+
+<footer class="band"><div class="in">
+  <h2>下一個還在做</h2>
+  <div class="go"><a href="https://www.linkedin.com/in/%E5%B0%8F%E7%99%BD-andyshih-916190a8/">LinkedIn</a><a href="https://github.com/bowwowxx">GitHub</a></div>
+</div></footer>
+
+<script>
+{
+const put=(id,rows)=>document.getElementById(id).innerHTML=rows.join('');
+put('purse',[['dragon','小龍',63],['cat','喵喵',57],['bear','小熊',34],['fox','小狐狸',9],['dog','小白',1]].map(([a,n,v])=>
+ `<li><div class="actor" style="background-image:url(images/actor-${a}.png)"></div><span>${n}</span><div class="bar"><i style="width:${v/63*75}%"></i>${v} 元</div></li>`));
+// [模型, 說明, 長條數值, 顯示文字, 目前主力]
+put('speed',[
+ ['Qwen3.8 27B','DFlash2 調校後，長輸出平均',37,'37.0'],
+ ['Qwen3.8 Flash-Next 125B','PyTorch + Triton，benchmark',70.48,'70.5'],
+ ['Qwen4 35B-A3B','NVFP4，Agent 實際使用平均',116.6,'116.6'],
+ ['DeepSeek V4.1 Flash 763B','Q2 量化，SSD Streaming',10.46,'10.5'],
+ ['Muse Glimmer 1.5 30B','目前主力，一般回覆',36,'26–36',1]
+].map(([n,d,v,t,now])=>`<li class="${now?'now':''}"><div><strong>${n}</strong><small>${d}</small></div><div class="track"><div class="bar"><i style="width:${v/116.6*100}%;flex:none"></i>${t}</div></div></li>`));
+put('list',[
+ ['小白 AI 鬧鐘','手錶每天早上用不同的台詞叫你起床。','ESP32'],
+ ['Bowwow Agent','自己寫的命令列 Agent，地端和雲端模型一鍵切換，也能無人值守跑流程。','Agent'],
+ ['AI 喵桌面版','會聽、會說、會動的 Live2D 桌面夥伴。','桌面'],
+ ['AI 戀愛小遊戲','從一句早安開始的短篇互動故事，畫面全用 ComfyUI 生成。<a href="https://bowwowxx.github.io/miao-game/">線上玩</a>','遊戲'],
+ ['持誦','陪你慢慢把經文背起來，不催不趕。','網頁'],
+ ['Hermes + REA + Ghidra','讓地端 AI 自己呼叫工具，不到一分鐘還原 Go 測試程式的密碼邏輯。','逆向工程'],
+ ['Laya 與 CLM 前置分類','執行指令前先判斷意圖和風險。有用，但不是非掛不可。','Agent']
+].map(([n,d,k])=>`<li><h3>${n}</h3><p>${d}</p><span>${k}</span></li>`));
+put('years',[
+ ['2010','噗浪機器人','用 Python 寫的自動發噗機。','https://dotblogs.com.tw/bowwowxx/2010/12/21/20283'],
+ ['2011','MSN 自動回覆','用 .NET 讓 MSN 自己回訊息。','https://dotblogs.com.tw/bowwowxx/2011/02/09/21283'],
+ ['2014','Rapiro 機器小女僕','能用手機遙控，也能聲控。','https://dotblogs.com.tw/bowwowxx/2014/04/29/144893'],
+ ['2015','PiTank 無線坦克車','Raspberry Pi 加上 Tamiya 底座，用網頁開車。','https://bowwowxx.github.io/ghblog/da-zao-raspberry-pi-wu-xian-tan-ke-che-pitank/'],
+ ['2017','TensorFlow 聊天機器人','在 Slack 上陪聊的深度學習機器人。','https://bowwow.tips/post/20170122/'],
+ ['2021','電子墨水太空站追蹤器','Raspberry Pi 配上彩色電子紙，看 ISS 飛到哪。','https://lnkd.in/p/gf3DyBXa'],
+ ['2024','Gemini DiscordBot','把 Gemini 接進 Discord。','https://github.com/bowwowxx/GeminiDiscordBot'],
+ ['2025','gpt-oss 生圖 MCP','讓本機模型自己呼叫工具畫圖。','https://www.linkedin.com/feed/update/urn:li:activity:7359306833448062976/']
+].map(([y,n,d,u])=>`<li><a href="${u}"><b>${y}</b><h3>${n} ↗</h3><p>${d}</p></a></li>`));
+}
+</script>
+</body>
+</html>
