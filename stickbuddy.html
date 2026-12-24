@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stickbuddy - 小白的 Bowwow 作品集</title>
+<meta name="description" content="AI 要動手之前先問我的實體許可鑰匙，搖一搖就是拒絕。">
+<link rel="icon" href="images/stickbuddy.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400;500;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#fffaf0,#16211f);--ink:light-dark(#2b2a26,#f3eddc);--soft:light-dark(#625e53,#b9b7a6);
+ --line:light-dark(#dfd5bd,#34443f);--green:light-dark(#3f7f52,#23483a);--roof:light-dark(#c4452f,#f0836a);
+ --pink:light-dark(#f8d3cf,#4b2b32);--blue:light-dark(#234a63,#10283a)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Chiron GoRound TC","Noto Sans TC","PingFang TC",sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible{outline:3px solid var(--roof);outline-offset:3px}
+h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}
+h1,h2{font-weight:800;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,52px)}
+h1 span{display:inline-block;white-space:pre}
+h2{font-size:clamp(30px,4.2vw,46px)}
+h3{font-size:20px;font-weight:800}
+.band{padding:clamp(44px,6vw,88px) max(5vw,16px)}
+.in{max-width:1180px;margin:auto}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.lead{margin-top:16px;max-width:34em}
+.state{display:inline-block;margin-bottom:12px;font-size:15px;font-weight:500}
+.note{font-size:14px;color:var(--soft);margin-top:18px}
+
+.top{background:var(--green);color:#fff8e6}
+nav{padding:8px max(5vw,16px)}
+nav .in{display:flex;flex-wrap:wrap;align-items:center;gap:0 24px}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+nav a:hover{text-decoration:underline}
+nav .brand{font-weight:800;font-size:21px;margin-right:auto}
+.hero{background:var(--pink)}.hero h1{margin-bottom:18px}
+.shot{width:100%;border-radius:16px;object-fit:cover;aspect-ratio:4/5}
+.wide{aspect-ratio:4/3}.tall{aspect-ratio:auto}
+.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:clamp(28px,4vw,48px)}.row figure{margin:0}.row .shot{aspect-ratio:1}
+figcaption{font-size:15px;margin-top:8px}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+.gold{background:light-dark(#fbe3a6,#3c2d14)}.blue{background:var(--blue);color:#f4f1e4}.night{background:#262a55;color:#f4eedd}
+.traps{margin-top:32px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px clamp(28px,5vw,72px)}.traps p{margin-top:8px}
+.end{background:var(--green);color:#fff8e6}
+@media(max-width:820px){.two,.traps{grid-template-columns:minmax(0,1fr)}.two .pic{order:-1}}
+@media(max-width:560px){.row{gap:10px}}
+.others{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:16px}.others a{min-height:44px;display:inline-flex;align-items:center}
+.px{image-rendering:pixelated;background:#000}.row .px{aspect-ratio:1;object-fit:contain}
+video.shot{background:#000;max-height:640px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px 28px;margin-top:30px}.facts div{display:flex;flex-direction:column-reverse;justify-content:flex-end}.facts dd{font-size:24px;font-weight:800;line-height:1.3}.facts dt{font-size:15px}
+table{border-collapse:collapse;width:100%;max-width:860px;margin-top:28px}th,td{padding:10px 18px 10px 0;text-align:left;vertical-align:top;border-bottom:1px solid color-mix(in srgb,currentColor 25%,transparent)}th{font-weight:800;white-space:nowrap}
+.blue .note,.night .note{color:#c3d2d8}
+.pets{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin-top:32px}.pets figure{margin:0}.pets canvas{width:100%;display:block;border-radius:16px;background:#000;image-rendering:pixelated}
+@media(max-width:600px){table{font-size:15px}th,td{padding-right:12px}}
+</style>
+</head>
+<body>
+<header class="top"><nav aria-label="主選單"><div class="in"><a class="brand" href="index.html">Bowwow</a><a href="index.html#watch">回到首頁</a></div></nav></header>
+<main>
+<section class="band hero"><div class="in"><div class="two"><div><h1>主人，<br>這個可以嗎？</h1><p class="lead">AI 會自己動手之後，總有幾件事想先看一眼。所以做了 Stickbuddy，一支拿在手上的實體許可鑰匙。</p><p class="lead">家裡的 bowwow agent 要跑指令、刪檔、git push 或改設定，會先停下來，跳到這個小螢幕問我。</p></div><div class="pic"><img class="shot wide" src="images/stickbuddy-ask.jpg" alt="Stickbuddy 螢幕顯示要執行的指令，下面是允許和不准兩個按鈕"></div></div></div></section>
+<section class="band "><div class="in"><div class="two"><div class="pic"><img class="shot" src="images/stickbuddy-idle.jpg" alt="Stickbuddy 待機畫面，橘色像素小狗、日期和時間"></div><div><span class="state">2026 年 7 月 17 日，燒錄成功</span><h2>把「人工核准」做成真的按鈕</h2><p class="lead">loop engineering 的規劃裡，有一關叫 Human Approval Gate。乾脆把它具象化，變成一個可以互動的實體裝置。</p><p class="lead">它用的是 M5StickS3。沒事的時候是一隻像素小狗；有事要問，會響一聲、自動亮螢幕、轉成橫的，告訴我要用什麼工具、做什麼事。</p></div></div></div></section>
+<section class="band gold"><div class="in"><h2>兩顆按鈕，加上搖一搖</h2><table><tr><th scope="row">A</th><td>允許</td></tr><tr><th scope="row">B，或搖一搖</th><td>不准</td></tr><tr><th scope="row">平常短按 A</th><td>看最近的訊息</td></tr><tr><th scope="row">平常長按 A</th><td>看狀態：現在的模式和模型</td></tr><tr><th scope="row">平常短按 B</th><td>關螢幕，有事要問會自己亮起來</td></tr><tr><th scope="row">平常長按 B</th><td>整個 agent 暫停，所有工具一律不准</td></tr></table><p class="note">狀態燈：綠色待機、藍色思考中、紅色等我決定、橘色暫停、灰色離線。</p></div></section>
+<section class="band "><div class="in"><h2>等你的時候，牠也沒閒著</h2><p class="lead">待機動畫是抽籤決定的：八次裡大約五次在散步眨眼，愛心、燈泡和迷惑各一次。</p><div class="pets"><figure><canvas width="180" height="150" data-pet="dog" data-act="idle" role="img" aria-label="待機，眨眼散步"></canvas><figcaption>待機，眨眼散步</figcaption></figure><figure><canvas width="180" height="150" data-pet="dog" data-act="heart" role="img" aria-label="愛心"></canvas><figcaption>愛心</figcaption></figure><figure><canvas width="180" height="150" data-pet="dog" data-act="bulb" role="img" aria-label="想到了"></canvas><figcaption>想到了</figcaption></figure><figure><canvas width="180" height="150" data-pet="dog" data-act="dizzy" role="img" aria-label="迷惑"></canvas><figcaption>迷惑</figcaption></figure><figure><canvas width="180" height="150" data-pet="dog" data-act="sleep" role="img" aria-label="暫停中，睡覺"></canvas><figcaption>暫停中，睡覺</figcaption></figure><figure><canvas width="180" height="150" data-pet="cat" data-act="idle" role="img" aria-label="也可以換成小貓"></canvas><figcaption>也可以換成小貓</figcaption></figure></div><p class="note">用裝置裡同一份像素圖畫的，每隻只有 12 × 9 格。</p></div></section>
+<section class="band blue"><div class="in"><h2>45 秒沒理它，也不會卡住</h2><div class="traps"><div><h3>是它來問，不是 AI 去找它</h3><p>Stickbuddy 每秒問一次「有沒有事要我決定？」，自己不用開伺服器，也不用固定位址。</p></div><div><h3>人不在也沒關係</h3><p>45 秒沒有回應，就回到電腦上原本的確認方式，agent 不會一直等下去。</p></div><div><h3>在家、出門都能用</h3><p>家裡 Wi-Fi 和手機熱點各存一組。斷線後每 15 秒重新找，換地方不用重開機，也不用重燒。</p></div><div><h3>想省電，還有 MQTT</h3><p>除了每秒問一次，也可以改成有事才推過來。延遲更低、更省電，斷線重連也會補上。</p></div></div></div></section>
+<section class="band "><div class="in"><div class="two"><div><h2>第一次燒錄的坑</h2><p class="lead">燒錄時出現 Could not configure port，就按住正面的按鍵，再短按側邊電源鍵，螢幕變黑就是進到下載模式了，再燒一次。之後就會自動重置。</p></div><div><h2>地端 AI 生活圈</h2><p class="lead">Stickbuddy 負責問，bowwow agent 負責做，再搭配自己的 Mac 介面和 llama，都在自己的機器上跑。噗噗。</p></div></div></div></section>
+</main>
+<footer class="band end"><div class="in"><h2>可以，但是先問我</h2><p class="others"><a href="index.html">回到首頁</a><a href="watch.html">手錶和露西</a><a href="tank.html">全息賽博魚缸</a><a href="deck.html">高鐵看板</a><a href="gb10.html">GB10 換模型</a><a href="town.html">AI 小鎮和競技場</a></p></div></footer>
+<script>
+const PETS={"dog": {"o": "#ffa500", "d": "#844100", "x": "#844100", "idle": [["..d......d..", ".oooooooo...", ".owooowoo...", ".oooooooood.", ".ooddoooood.", ".oooooooodd.", ".oooooooo...", ".od.od.od...", ".dd.dd.dd..."], [".d......d...", ".oooooooo..d", ".owooowoo.d.", ".oooooooood.", ".ooddooooo..", ".oooooooo...", ".oooooooo...", ".od.od.od...", ".d..d..d...."]], "dizzy": [["..d......d..", ".oooooooo...", ".oxoooxoo...", ".ooooooood..", ".ooddooood..", ".oooooooo...", ".oooooooo...", ".od.od.od...", ".dd.dd.dd..."], ["..d......d..", ".oooooooo...", ".ooxoooxo...", ".ooooooood..", ".ooddooood..", ".oooooooo...", ".oooooooo...", ".od.od.od...", ".dd.dd.dd..."]]}, "cat": {"o": "#adaead", "d": "#4a494a", "x": "#4a494a", "idle": [[".d.......d..", ".dd.....dd..", ".oooooooo...", "dowooowood..", ".ooodoooo..d", "doooooooood.", ".oooooooo...", ".od.od.od...", ".dd.dd.dd..."], [".d.......d..", ".dd.....dd..", ".oooooooo..d", "dowooowood.d", ".ooodoooo.d.", "dooooooood..", ".oooooooo...", ".od.od.od...", ".d..d..d...."]], "dizzy": [[".d.......d..", ".dd.....dd..", ".oooooooo...", "doxoooxood..", ".ooodoooo...", "dooooooood..", ".oooooooo...", ".od.od.od...", ".dd.dd.dd..."], [".d.......d..", ".dd.....dd..", ".oooooooo...", "dooxoooxod..", ".ooodoooo...", "dooooooood..", ".oooooooo...", ".od.od.od...", ".dd.dd.dd..."]]}};
+const HEART=[".h.h.","hhhhh",".hhh.","..h.."],BULB=["yyy","yyy","yyy",".d.",".d."];
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;let step=1;
+function draw(){document.querySelectorAll('[data-pet]').forEach((cv,i)=>{
+ const p=PETS[cv.dataset.pet],act=cv.dataset.act,c=cv.getContext('2d'),s=10,f=step%2;
+ let x=30,y=45;c.clearRect(0,0,180,150);
+ const put=(rows,x,y,s,map)=>rows.forEach((r,j)=>[...r].forEach((k,n)=>{if(map[k]){c.fillStyle=map[k];c.fillRect(x+n*s,y+j*s,s,s)}}));
+ const shut=act=='sleep'||(act=='idle'&&step%4==3);
+ if(act=='dizzy')x+=f?5:-5;
+ if(act=='idle')x+=[0,10,10,0,-10,-10][Math.floor(step/3)%6];
+ put(act=='dizzy'?p.dizzy[f]:p.idle[act=='idle'?f:0],x,y,s,{...p,w:shut?p.o:'#fff'});
+ if(act=='heart'&&f)put(HEART,x+100,y-30,6,{h:'#f00'});
+ if(act=='bulb'&&f)put(BULB,x+40,y-40,6,{y:'#ff0',d:p.d});
+ if(act=='sleep'){c.fillStyle='#0ff';c.font='bold 20px monospace';c.fillText('zZ',x+110,y+6)}
+})}
+draw();if(!still)setInterval(()=>{step++;draw()},500);
+</script>
+</body></html>
