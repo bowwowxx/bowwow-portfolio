@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>高鐵看板 - 小白的 Bowwow 作品集</title>
+<meta name="description" content="從一個高鐵時刻表，做到航班、塔羅、控制 Mac，再搬上 Touch Bar。">
+<link rel="icon" href="images/watch-character.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400;500;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#fffaf0,#16211f);--ink:light-dark(#2b2a26,#f3eddc);--soft:light-dark(#625e53,#b9b7a6);
+ --line:light-dark(#dfd5bd,#34443f);--green:light-dark(#3f7f52,#23483a);--roof:light-dark(#c4452f,#f0836a);
+ --pink:light-dark(#f8d3cf,#4b2b32);--blue:light-dark(#234a63,#10283a)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Chiron GoRound TC","Noto Sans TC","PingFang TC",sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible{outline:3px solid var(--roof);outline-offset:3px}
+h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}
+h1,h2{font-weight:800;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,52px)}
+h1 span{display:inline-block;white-space:pre}
+h2{font-size:clamp(30px,4.2vw,46px)}
+h3{font-size:20px;font-weight:800}
+.band{padding:clamp(44px,6vw,88px) max(5vw,16px)}
+.in{max-width:1180px;margin:auto}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.lead{margin-top:16px;max-width:34em}
+.state{display:inline-block;margin-bottom:12px;font-size:15px;font-weight:500}
+.note{font-size:14px;color:var(--soft);margin-top:18px}
+
+.top{background:var(--green);color:#fff8e6}
+nav{padding:8px max(5vw,16px)}
+nav .in{display:flex;flex-wrap:wrap;align-items:center;gap:0 24px}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+nav a:hover{text-decoration:underline}
+nav .brand{font-weight:800;font-size:21px;margin-right:auto}
+.hero{background:var(--pink)}.hero h1{margin-bottom:18px}
+.shot{width:100%;border-radius:16px;object-fit:cover;aspect-ratio:4/5}
+.wide{aspect-ratio:4/3}.tall{aspect-ratio:auto}
+.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:clamp(28px,4vw,48px)}.row figure{margin:0}.row .shot{aspect-ratio:1}
+figcaption{font-size:15px;margin-top:8px}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+.gold{background:light-dark(#fbe3a6,#3c2d14)}.blue{background:var(--blue);color:#f4f1e4}.night{background:#262a55;color:#f4eedd}
+.traps{margin-top:32px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px clamp(28px,5vw,72px)}.traps p{margin-top:8px}
+.end{background:var(--green);color:#fff8e6}
+@media(max-width:820px){.two,.traps{grid-template-columns:minmax(0,1fr)}.two .pic{order:-1}}
+@media(max-width:560px){.row{gap:10px}}
+.others{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:16px}.others a{min-height:44px;display:inline-flex;align-items:center}
+.speed{margin-top:36px;display:grid;gap:18px}
+.speed li{list-style:none;display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:4px 24px;align-items:center}
+.speed small{display:block;font-size:14px;color:#c3d2d8;line-height:1.45}
+.speed .track{padding-right:7.5em}
+.speed .bar i{height:32px;background:#6db6c4}
+.speed .now i{background:#f2b84b}
+.bar{display:flex;align-items:center;gap:10px;font-weight:800;white-space:nowrap}.bar i{border-radius:4px;min-width:4px}
+.speed.short li{grid-template-columns:minmax(0,12em) minmax(0,1fr)}
+.actor{width:32px;height:48px;flex:none;background-size:128px 192px;image-rendering:pixelated}
+.folk{list-style:none;margin-top:32px;border-bottom:1px solid var(--line)}.folk li{display:grid;grid-template-columns:32px 5em minmax(0,1fr) auto;gap:6px 20px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}
+.dark{background:light-dark(#1b2436,#0f1623);color:#eef2f7}
+.strips img{display:block;width:100%;height:auto;min-height:44px;object-fit:cover;object-position:left;margin-top:14px;border-radius:8px}
+.scene{height:clamp(240px,46vh,460px);width:100%;object-fit:cover;object-position:45% 55%;image-rendering:pixelated}
+.qs{margin:16px 0 0 1.2em;display:grid;gap:8px}
+.others{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:16px}.others a{min-height:44px;display:inline-flex;align-items:center}
+@media(max-width:600px){.speed li,.speed.short li{grid-template-columns:minmax(0,1fr)}.folk li{grid-template-columns:32px 4em minmax(0,1fr)}.folk strong{grid-column:3}}
+</style>
+</head>
+<body>
+<header class="top"><nav aria-label="主選單"><div class="in"><a class="brand" href="index.html">Bowwow</a><a href="index.html#deck">回到首頁</a></div></nav></header>
+<main>
+<section class="band gold"><div class="in"><div class="two"><div><h1>原本只想知道<br>下一班高鐵</h1><p class="lead">想做個小小的時刻表，下班前看一眼，抓一下回家的時間。結果功能越加越多，現在每天上班都會用到，桌上不能沒有它。</p></div><div class="pic"><img class="shot wide" src="images/deck-real.jpg" alt="架在筆電鍵盤上的看板，顯示高鐵時刻表"></div></div></div></section>
+<section class="band "><div class="in"><div class="two"><div class="pic"><img class="shot wide" src="images/deck-first.jpg" alt="桌上的第一版看板，後面有一尊金色濟公像"></div><div><span class="state">2026 年 10 月 30 日，第一版</span><h2>下班看高鐵，<br>沒出國也看看飛機</h2><p class="lead">4.3 吋的 ESP32-S3 觸控螢幕到貨，就和 AI 喵一起研究、寫程式、除錯。選好車站，切換南下或北上，就能翻當天的班次。</p><p class="lead">既然都做了，乾脆把桃園機場的航班也加進來，畫面做成機場看板的樣子。沒出國的日子，看看今天有哪些飛機飛出去，也挺開心的。</p></div></div></div></section>
+<section class="band hero"><div class="in"><div class="two"><div><span class="state">11 月 3 日，改良版</span><h2>還剩多少時間可以奔跑</h2><p class="lead">加上自動校時、全線 12 個車站，還有最重要的下一班倒數：看看還剩多少時間可以奔跑。</p><p class="lead">本來只是小玩具，不小心變成每天下班趕車的工具。</p></div><div class="pic"><img class="shot wide" src="images/deck-airport.jpg" alt="手拿看板，顯示桃園機場的出境航班" style="object-position:50% 88%"></div></div></div></section>
+<section class="band "><div class="in"><div class="two"><div class="pic"><img class="shot wide" src="images/deck-route.jpg" alt="看板上的車次路線，小火車停在台中和新竹之間"></div><div><span class="state">11 月 11 日，2.0</span><h2>它開始自己開高鐵</h2><p class="lead">點一下車次，就能看到停靠站和每一站的到發時間。小火車會照著當天的班表，沿路線慢慢往前移。</p><p class="lead">60 秒沒人碰，它就自己切到動態展示。為了讓小小的 ESP32 跑得順，每天的班表資料也特別精簡過。</p></div></div></div></section>
+<section class="band blue"><div class="in"><span class="state">11 月 13 日，3.0</span><h2>那天微軟大爆炸，剛好來玩看板</h2><p class="lead">VPN 收不到認證信，Teams 也還沒恢復，那就來看看自己的小看板。研究了一整晚，終於把可愛的火車動畫放進去。</p><div class="row"><figure><img class="shot " src="images/deck-train.jpg" alt="看板上的火車動畫"><figcaption>火車動畫</figcaption></figure><figure><img class="shot " src="images/deck-tarot.jpg" alt="看板上的像素塔羅"><figcaption>78 張塔羅牌，開會前先抽一張</figcaption></figure><figure><img class="shot " src="images/deck-mac.jpg" alt="看板上的 Mac 控制面板"><figcaption>用藍牙控制 Mac：鎖定、截圖、音量</figcaption></figure></div></div></section>
+<section class="band strips"><div class="in"><span class="state">12 月 2 日</span><h2>Apple 都放棄 Touch Bar 了</h2><p class="lead">但社畜還沒放棄追趕下班的高鐵。看到同事的 MacBook Pro 有久違的 Touch Bar，就把倒數搬了上去。班表每天自動更新，存在本機，沒網路也能看。</p><p class="lead">工作到心情煩悶，還可以按一下小火車，看它跑來跑去，甚至調整速度。</p><p class="lead"><a href="https://github.com/bowwowxx/bowwow-thsr-touchbar">程式開源在 GitHub</a></p><img src="images/touchbar-countdown.png" alt="Touch Bar 上的北上和南下發車倒數"><img src="images/pixel-railway-day.png" alt="Touch Bar 上的像素鐵道"></div></section>
+</main>
+<footer class="band end"><div class="in"><h2>下班的高鐵，還是要用跑的</h2><p class="others"><a href="index.html">回到首頁</a><a href="watch.html">手錶和露西</a><a href="gb10.html">GB10 換模型</a><a href="town.html">AI 小鎮和競技場</a></p></div></footer>
+</body></html>

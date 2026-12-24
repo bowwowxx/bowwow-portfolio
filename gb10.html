@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GB10 換模型 - 小白的 Bowwow 作品集</title>
+<meta name="description" content="一台桌上小主機的換腦紀錄，從 9B 到 763B。">
+<link rel="icon" href="images/watch-character.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400;500;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#fffaf0,#16211f);--ink:light-dark(#2b2a26,#f3eddc);--soft:light-dark(#625e53,#b9b7a6);
+ --line:light-dark(#dfd5bd,#34443f);--green:light-dark(#3f7f52,#23483a);--roof:light-dark(#c4452f,#f0836a);
+ --pink:light-dark(#f8d3cf,#4b2b32);--blue:light-dark(#234a63,#10283a)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Chiron GoRound TC","Noto Sans TC","PingFang TC",sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible{outline:3px solid var(--roof);outline-offset:3px}
+h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}
+h1,h2{font-weight:800;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,52px)}
+h1 span{display:inline-block;white-space:pre}
+h2{font-size:clamp(30px,4.2vw,46px)}
+h3{font-size:20px;font-weight:800}
+.band{padding:clamp(44px,6vw,88px) max(5vw,16px)}
+.in{max-width:1180px;margin:auto}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.lead{margin-top:16px;max-width:34em}
+.state{display:inline-block;margin-bottom:12px;font-size:15px;font-weight:500}
+.note{font-size:14px;color:var(--soft);margin-top:18px}
+
+.top{background:var(--green);color:#fff8e6}
+nav{padding:8px max(5vw,16px)}
+nav .in{display:flex;flex-wrap:wrap;align-items:center;gap:0 24px}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+nav a:hover{text-decoration:underline}
+nav .brand{font-weight:800;font-size:21px;margin-right:auto}
+.hero{background:var(--pink)}.hero h1{margin-bottom:18px}
+.shot{width:100%;border-radius:16px;object-fit:cover;aspect-ratio:4/5}
+.wide{aspect-ratio:4/3}.tall{aspect-ratio:auto}
+.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:clamp(28px,4vw,48px)}.row figure{margin:0}.row .shot{aspect-ratio:1}
+figcaption{font-size:15px;margin-top:8px}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+.gold{background:light-dark(#fbe3a6,#3c2d14)}.blue{background:var(--blue);color:#f4f1e4}.night{background:#262a55;color:#f4eedd}
+.traps{margin-top:32px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px clamp(28px,5vw,72px)}.traps p{margin-top:8px}
+.end{background:var(--green);color:#fff8e6}
+@media(max-width:820px){.two,.traps{grid-template-columns:minmax(0,1fr)}.two .pic{order:-1}}
+@media(max-width:560px){.row{gap:10px}}
+.others{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:16px}.others a{min-height:44px;display:inline-flex;align-items:center}
+.speed{margin-top:36px;display:grid;gap:18px}
+.speed li{list-style:none;display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:4px 24px;align-items:center}
+.speed small{display:block;font-size:14px;color:#c3d2d8;line-height:1.45}
+.speed .track{padding-right:7.5em}
+.speed .bar i{height:32px;background:#6db6c4}
+.speed .now i{background:#f2b84b}
+.bar{display:flex;align-items:center;gap:10px;font-weight:800;white-space:nowrap}.bar i{border-radius:4px;min-width:4px}
+.speed.short li{grid-template-columns:minmax(0,12em) minmax(0,1fr)}
+.actor{width:32px;height:48px;flex:none;background-size:128px 192px;image-rendering:pixelated}
+.folk{list-style:none;margin-top:32px;border-bottom:1px solid var(--line)}.folk li{display:grid;grid-template-columns:32px 5em minmax(0,1fr) auto;gap:6px 20px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}
+.dark{background:light-dark(#1b2436,#0f1623);color:#eef2f7}
+.strips img{display:block;width:100%;height:auto;min-height:44px;object-fit:cover;object-position:left;margin-top:14px;border-radius:8px}
+.scene{height:clamp(240px,46vh,460px);width:100%;object-fit:cover;object-position:45% 55%;image-rendering:pixelated}
+.qs{margin:16px 0 0 1.2em;display:grid;gap:8px}
+.others{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:16px}.others a{min-height:44px;display:inline-flex;align-items:center}
+@media(max-width:600px){.speed li,.speed.short li{grid-template-columns:minmax(0,1fr)}.folk li{grid-template-columns:32px 4em minmax(0,1fr)}.folk strong{grid-column:3}}
+</style>
+</head>
+<body>
+<header class="top"><nav aria-label="主選單"><div class="in"><a class="brand" href="index.html">Bowwow</a><a href="index.html#gb10">回到首頁</a></div></nav></header>
+<main>
+<section class="band blue"><div class="in"><h1>沒有最愛，只有最新歡</h1><p class="lead">家裡的 Hermes 喵每次換腦，都是真的拿去工作：修改程式、查資料、呼叫工具，再決定留不留。這一頁就是換腦紀錄。</p></div></section>
+<section class="band "><div class="in"><span class="state">2026 年 3 月到 5 月，Mac mini</span><h2>從一台小 Mac mini 開始</h2><p class="lead">一開始是小資方案：大流量的工作丟給地端的 Qwen3.5 9B 當苦工，需要品質的再交給 OpenAI。</p><p class="lead">5 月看到 MTP 這種推測解碼，先猜好幾個字再一次驗證。重新編譯 llama.cpp、找到能用的模型、接進 Hermes，回應速度明顯變好，連 LINE Bot 都還能接受。</p></div></section>
+<section class="band gold"><div class="in"><div class="two"><div class="pic"><img class="shot tall" src="images/gb10-taichi.jpg" alt="模型畫出來的太極圖"></div><div><span class="state">6 月 3 日，Step-3.7-Flash</span><h2>像在迎接魔王</h2><p class="lead">198B 的模型，檔案超過 100 GB，分成三個檔下載。調了半天參數終於跑起來，吃掉 110 GB 記憶體。</p><p class="lead">叫它畫一個太極圖，是當時看過畫得最好的。</p></div></div></div></section>
+<section class="band blue"><div class="in"><span class="state">9 月 12 日，Qwen3.8 27B</span><h2>剛換上去，感覺不怎麼樣</h2><p class="lead">DFlash2 一次猜一整段，再交給主模型驗證。剛換上時和原本差不多。後來讓它每次少猜一點，KV cache 從 q8_0 換成 f16，猜中的比例從三成多升到六、七成，速度才真的上來。</p><ul class="speed short"><li><div><strong>調整前</strong></div><div class="track"><div class="bar"><i style="width:76.2%;flex:none"></i>28.2</div></div></li><li class=now><div><strong>調整後</strong><small>長輸出平均</small></div><div class="track"><div class="bar"><i style="width:100.0%;flex:none"></i>37.0</div></div></li></ul><p class="note" style="color:#c3d2d8">生成速度，單位 tok/s。</p></div></section>
+<section class="band "><div class="in"><span class="state">10 月 7 日，Qwen3.8 Flash-Next 125B</span><h2>原本以為 100B 就是上限</h2><p class="lead">模型吃到 90 多 GB 之後，通常就慢到不太能用。換成 PyTorch + Triton 的新做法，125B 測到 70.48 tok/s，回不去了。</p><p class="lead">中間卡在一個一直啟動失敗的錯誤，最後發現是模型的索引檔兩天前才改過，換回舊版就好了。</p></div></section>
+<section class="band dark"><div class="in"><span class="state">11 月 25 日，Inkling 2 Mini</span><h2>一片好評，換上去反而慢三倍</h2><p class="lead">同樣的 Hermes 任務，原本約 30 秒，換了之後要 100 秒以上。研究了一下，Hermes 一開口就先送出約 20K tokens，光是讀完這些字就差很多。</p><ul class="speed short"><li class=now><div><strong>Qwen3.8 27B</strong><small>讀完長 Prompt</small></div><div class="track"><div class="bar"><i style="width:49.5%;flex:none"></i>42 秒</div></div></li><li><div><strong>Inkling 2 Mini</strong><small>讀完長 Prompt</small></div><div class="track"><div class="bar"><i style="width:100.0%;flex:none"></i>84.9 秒</div></div></li></ul><p class="lead">最後默默換了回去。模型跑分漂亮、吐字快，不代表 Agent 做事就快。最熱門的，不一定最適合自己。</p></div></section>
+<section class="band hero"><div class="in"><span class="state">12 月 5 日，Qwen4 35B-A3B</span><h2>只能含淚當渣男</h2><p class="lead">早上 10 點一放出來，晚上就忍不住換了。簡單測 API 約 67 tok/s，還好而已；真正讓 Hermes 跑起來，平均約 116.6，最高 172.9。</p><p class="lead">43 GB 的模型，GPU 記憶體只用了 20.9 GB。同時開 8 個位子，小鎮居民和 Hermes 不用再排隊。</p></div></section>
+<section class="band "><div class="in"><span class="state">12 月 16 日，DeepSeek V4.1 Flash 763B</span><h2>為了它，全鎮放無薪假</h2><p class="lead">光下載就要 366 GB，快兩套 GTA6。靠 Redis 之父 antirez 的 DS4 引擎，把放不進記憶體的部分留在 SSD，居然真的在家裡跑起來了，平均 10.46 tok/s。</p><p class="lead">為了騰出機器，AI 小鎮的居民全體放無薪假。Hermes 喵換上這顆大腦後，查完資料還不忘說：「主人換這個模型很有眼光。」</p><ul class="speed short"><li><div><strong>體驗一下</strong></div><div class="track"><div class="bar"><i style="width:16.7%;flex:none"></i>10 以下</div></div></li><li><div><strong>有日常使用價值</strong></div><div class="track"><div class="bar"><i style="width:50.0%;flex:none"></i>20～30</div></div></li><li><div><strong>考慮當主力</strong></div><div class="track"><div class="bar"><i style="width:83.3%;flex:none"></i>40～50</div></div></li><li><div><strong>超乎預期</strong></div><div class="track"><div class="bar"><i style="width:100.0%;flex:none"></i>60 以上</div></div></li></ul><p class="note">這是我自己訂的速度門檻，單位 tok/s。</p></div></section>
+<section class="band gold"><div class="in"><span class="state">12 月 22 日，Muse Glimmer 1.5 30B</span><h2>目前的主力</h2><p class="lead">一般回覆 26 到 36 tok/s，呼叫工具時 55 到 67。看圖也在同一個模型裡，0.5 秒就開始回答。模型只佔 18.4 GB，功耗 39 W。</p><p class="lead">換腦成功。至於能撐多久，就看下一個新歡什麼時候來。</p></div></section>
+<section class="band"><div class="in"><p class="note" style="margin:0">數字都是當時在自己機器上的實測。每次的量化、設定、任務和推論引擎都不同，不是同條件的排名。</p></div></section>
+</main>
+<footer class="band end"><div class="in"><h2>換腦紀錄，還沒寫完</h2><p class="others"><a href="index.html">回到首頁</a><a href="watch.html">手錶和露西</a><a href="deck.html">高鐵看板</a><a href="town.html">AI 小鎮和競技場</a></p></div></footer>
+</body></html>
