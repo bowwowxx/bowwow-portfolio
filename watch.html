@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>手錶和露西 - 小白的 Bowwow 作品集</title>
+<meta name="description" content="從一塊 ESP32 手錶開發板，做到掛在識別證上的 AI 小員工。">
+<link rel="icon" href="images/watch-character.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400;500;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#fffaf0,#16211f);--ink:light-dark(#2b2a26,#f3eddc);--soft:light-dark(#625e53,#b9b7a6);
+ --line:light-dark(#dfd5bd,#34443f);--green:light-dark(#3f7f52,#23483a);--roof:light-dark(#c4452f,#f0836a);
+ --pink:light-dark(#f8d3cf,#4b2b32);--blue:light-dark(#234a63,#10283a)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Chiron GoRound TC","Noto Sans TC","PingFang TC",sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible{outline:3px solid var(--roof);outline-offset:3px}
+h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}
+h1,h2{font-weight:800;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,52px)}
+h1 span{display:inline-block;white-space:pre}
+h2{font-size:clamp(30px,4.2vw,46px)}
+h3{font-size:20px;font-weight:800}
+.band{padding:clamp(44px,6vw,88px) max(5vw,16px)}
+.in{max-width:1180px;margin:auto}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.lead{margin-top:16px;max-width:34em}
+.state{display:inline-block;margin-bottom:12px;font-size:15px;font-weight:500}
+.note{font-size:14px;color:var(--soft);margin-top:18px}
+
+.top{background:var(--green);color:#fff8e6}
+nav{padding:8px max(5vw,16px)}
+nav .in{display:flex;flex-wrap:wrap;align-items:center;gap:0 24px}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+nav a:hover{text-decoration:underline}
+nav .brand{font-weight:800;font-size:21px;margin-right:auto}
+.hero{background:var(--pink)}.hero h1{margin-bottom:18px}
+.shot{width:100%;border-radius:16px;object-fit:cover;aspect-ratio:4/5}
+.wide{aspect-ratio:4/3}.tall{aspect-ratio:auto}
+.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:clamp(28px,4vw,48px)}.row figure{margin:0}.row .shot{aspect-ratio:1}
+figcaption{font-size:15px;margin-top:8px}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+.gold{background:light-dark(#fbe3a6,#3c2d14)}.blue{background:var(--blue);color:#f4f1e4}.night{background:#262a55;color:#f4eedd}
+.traps{margin-top:32px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px clamp(28px,5vw,72px)}.traps p{margin-top:8px}
+.end{background:var(--green);color:#fff8e6}
+@media(max-width:820px){.two,.traps{grid-template-columns:minmax(0,1fr)}.two .pic{order:-1}}
+@media(max-width:560px){.row{gap:10px}}
+</style>
+</head>
+<body>
+<header class="top"><nav aria-label="主選單"><div class="in"><a class="brand" href="index.html">Bowwow</a><a href="index.html#watch">回到首頁</a></div></nav></header>
+<main>
+<section class="band hero"><div class="in"><div class="two"><div><h1>沒有 Apple Watch，就自己做一支</h1>
+<p class="lead">一開始只是一塊手錶開發板。不到一個月，它會叫我起床、會跟我聊天，識別證旁邊還多掛了一個 AI 小員工。</p></div>
+<div class="pic"><img class="shot wide" src="images/watch-wrist.jpg" alt="戴在手上的自製手錶，畫面是 Bowwow Watch 主選單"></div></div></div></section>
+<section class="band "><div class="in"><div class="two"><div class="pic"><img class="shot wide" src="images/watch-parts.jpg" alt="拆開的手錶，看得到電路板和電池"></div><div><span class="state">2026 年 11 月 24 日，第一版</span><h2>一塊開發板，加一條錶帶</h2><p class="lead">ESP32-C6 的觸控手錶開發板，之前和電子看板一起挑的，終於到貨。既然是手錶，最該做的就是用講的：按住按鈕問問題，小白 AI 聽懂之後交給 ChatGPT 回答，不用每次都拿手機出來打字。</p><p class="lead">實用的有高鐵班次和下一班倒數。剩下的，都是自己喜歡才放進去的。</p></div></div><div class="row"><figure><img class="shot " src="images/watch-os.jpg" alt="手錶主選單"><figcaption>主選單</figcaption></figure><figure><img class="shot " src="images/watch-fortune.jpg" alt="手錶上的籤詩"><figcaption>抽籤，還附解籤</figcaption></figure><figure><img class="shot " src="images/watch-woodfish.jpg" alt="手錶上的電子木魚"><figcaption>電子木魚，功德 +1</figcaption></figure></div></div></section>
+<section class="band gold"><div class="in"><div class="two"><div><span class="state">11 月 26 日</span><h2>手錶最重要的功能，<br>果然還是鬧鐘</h2><p class="lead">每天早上，小白 AI 會用不同的台詞叫我起床。比起一成不變的鬧鐘聲，現在多了一點期待：今天它會說什麼？</p></div><div class="pic"><img class="shot wide" src="images/watch-alarm.jpg" alt="手錶上的鬧鐘畫面，有停止和延後五分鐘"></div></div></div></section>
+<section class="band hero"><div class="in"><div class="two"><div class="pic"><img class="shot wide" src="images/watch-real.jpg" alt="手錶上粉紅色的 Muse 小助理"></div><div><span class="state">12 月 11 日，Muse 版</span><h2>把有智慧的電子寵物戴在手上</h2><p class="lead">Muse 剛開放，大家玩瘋了。我沒有 Apple Watch，就拿這支來改。按住直接說話，查新聞、問機票都可以，它會用語音回答，對話也同步到手機和電腦。</p><p class="lead">還幫它弄了一個粉粉嫩嫩的角色。高鐵班表和鬧鐘都留著。</p></div></div></div></section>
+<section class="band "><div class="in"><div class="two"><div><span class="state">12 月 13 日，露西報到</span><h2>公司多了一個新員工</h2><p class="lead">下一步想做能掛在身上的，就有了露西。她住在一支 StickS3 裡，掛在我的識別證旁邊。按住說話、放開送出，她會用自己的聲音回答，頭像會動，也有中文字幕。</p><p class="lead">目前薪資：USB-C。</p><p class="lead"><a href="https://github.com/bowwowxx/bowwow-muse-ai-stick">程式開源在 GitHub</a></p></div><div class="pic"><img class="shot" style="object-position:50% 10%" src="images/stick.jpg" alt="StickS3 上的露西，螢幕顯示時間和麥克風"></div></div></div></section>
+<section class="band blue"><div class="in"><h2>她差點不會動</h2><div class="traps">
+<div><h3>認得的字太多，就沒力氣動了</h3><p>完整的中文字型約 1.2 MB，裝進去之後記憶體只剩約 1.75 MB，動畫卻要 1.79 MB 才肯播，就差那麼一點點。最後只留 5401 個常用字，字和動畫才能同時存在。代價是遇到罕用字，她會給你一個方格。</p></div>
+<div><h3>打一個字，喇叭就關了</h3><p>接著電腦測試時，單獨送一個英文字母會被當成按鍵。有一次就這樣不小心把喇叭關掉了，後來指令一律加上開頭符號才送。</p></div>
+</div></div></section>
+<section class="band "><div class="in"><div class="two"><div class="pic"><img class="shot" style="object-position:50% 25%" src="images/tank-cube.jpg" alt="充電器上的手錶，螢幕上放著透明方塊，裡面有全息小魚"></div><div><span class="state">12 月 18 日</span><h2>老師說辦公桌放魚缸會旺</h2><p class="lead">但我懶得換水，所以做了一個全息的。同款手錶放平，上面擺一個透明方塊，魚就浮在裡面游。</p><p class="lead">餵魚交給露西：把她拿起來晃一晃，飼料就掉下去了。賽博的水也是水，賽博的財也是財。</p></div></div></div></section>
+<section class="band night"><div class="in"><div class="two"><div><span class="state">12 月 21 日，Snack Lucy 24H</span><h2>露西下班後，<br>在 LINE 開了一間酒吧</h2><p class="lead">看到《華燈初上》羅絲媽媽的小夜燈，我也想要一間。我沒有店面，但有 Cloudflare、Muse 和一台 Mac mini。</p><p class="lead">媽媽桑露西愛聊天、愛猜拳，還愛開香檳塔。剛開始傳「開店」要等 47 秒，後來調到 4 秒。冬至那天，她還會請客人吃湯圓。</p><p class="lead">燈一直亮著，就有人在等你。前提是 Mac mini 有開機。</p></div><div class="pic"><div class="duo"><img class="shot tall" src="images/lucy-joke.jpg" alt="露西在 LINE 上講工程師笑話"><img class="shot tall" src="images/lucy-bar.jpg" alt="LINE 酒吧的選單，有點歌、划拳和真心話"></div></div></div></div></section>
+</main>
+<footer class="band end"><div class="in"><h2>買不到想要的，就自己做一個</h2><p class="lead"><a href="index.html#watch">回到首頁，看其他專案</a></p></div></footer>
+</body></html>
