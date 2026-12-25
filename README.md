@@ -9,7 +9,7 @@
 | [首頁](https://bowwow.tips/) | 現在在玩什麼 |
 | [手錶和露西](https://bowwow.tips/watch.html) | ESP32 AI 手錶、掛在識別證旁的 AI 小員工 |
 | [全息賽博魚缸](https://bowwow.tips/tank.html) | 不用換水的魚缸，還有一隻愛躺著的白海豹 |
-| [Stickbuddy](https://bowwow.tips/stickbuddy.html) | AI 要動手之前，先跳到小螢幕問我，搖一搖就是拒絕（Human-in-the-loop） |
+| [Stickbuddy](https://bowwow.tips/stickbuddy.html) | AI 要動手之前，先跳到小螢幕問我，搖一搖就是拒絕。Human-in-the-loop（HITL） |
 | [高鐵看板](https://bowwow.tips/deck.html) | 高鐵時刻、航班和 Mac 控制的桌面看板 |
 | [GB10 換模型](https://bowwow.tips/gb10.html) | 本地 LLM 每一次換腦的紀錄 |
 | [AI 小鎮和競技場](https://bowwow.tips/town.html) | AI 居民的生活，和模型寫 Bot 對打 |
