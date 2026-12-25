@@ -14,6 +14,7 @@
 | [GB10 換模型](https://bowwow.tips/gb10.html) | 本地 LLM 每一次換腦的紀錄 |
 | [AI 小鎮和競技場](https://bowwow.tips/town.html) | AI 居民的生活，和模型寫 Bot 對打 |
 | [花園守衛戰](https://bowwow.tips/garden.html) | 颱風天做出來的塔防遊戲 |
+| [關於小白](https://bowwow.tips/about/) | 我是誰，和以前的部落格 |
 | [還有這些](https://bowwow.tips/more.html) | AI 鬧鐘、桌面貓咪、戀愛小遊戲等其他小東西 |
 
 ## 更新方式
