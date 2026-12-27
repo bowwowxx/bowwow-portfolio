@@ -127,7 +127,7 @@ footer .go a{display:inline-flex;align-items:center;min-height:48px;padding:0 22
     <h2>小鎮第 4 天，就有了貧富差距</h2>
     <p class="lead">讓 AI 住進同一座像素小鎮，自己工作、聊天、交朋友。同一個地端模型，會不會因為不同的經驗和記憶，長出不同的人格？</p>
     <p class="lead">小白沒有固定工作，身上只剩 1 元，朋友卻最多，幸福指數 100。</p>
-    <p class="note">當時累積 420 筆生活事件、448 筆居民記憶、41 次對話、9 次人格演化。小鎮現在有七位居民。</p>
+    <p class="note">2026 年 12 月 1 日的紀錄：累積 420 筆生活事件、448 筆居民記憶、41 次對話、9 次人格演化。小鎮現在有七位居民。</p>
 <p class="lead"><a href="town.html">看小鎮的人口普查</a></p>
   </div>
   <div><h3>第 4 天的居民財產</h3><ul class="purse" id="purse" style="margin-top:18px"></ul></div>
@@ -136,7 +136,7 @@ footer .go a{display:inline-flex;align-items:center;min-height:48px;padding:0 22
 <section class="band arena" id="arena"><div class="in two">
   <img class="shot" src="images/arena.jpg" alt="紅藍兩台戰車在磚牆迷宮裡對戰">
   <div>
-    <span class="state">Bowwow AI Arena</span>
+    <span class="state">Bowwow AI Arena，2026 年 12 月</span>
     <h2>兩個模型寫 Bot，進場對打</h2>
     <p class="lead">紅藍雙方各交一支 JavaScript Bot，開打之後就不能再問模型。打完只拿自己看過的資料回去檢討，改版再戰。</p>
 <p class="lead"><a href="town.html#arena">看第二場戰況</a></p>
@@ -168,7 +168,7 @@ footer .go a{display:inline-flex;align-items:center;min-height:48px;padding:0 22
   <span class="state">GB10 本地 LLM，主力模型常常換</span>
   <h2>一台桌上小主機，跑過 27B 到 763B</h2>
   <p class="lead">一開始是用 Mac mini 養龍蝦 OpenClaw，後來換成 Hermes。2026 年搬來這台 GB10，才真的有東西可以玩。</p>
-  <p class="lead">現在 Hermes 喵全靠它。每次有新模型，就換上去跑真正的 Agent 工作，再決定留不留。</p>
+  <p class="lead">現在喵喵（跑在 Hermes 上）全靠它。每次有新模型，就換上去跑真正的 Agent 工作，再決定留不留。</p>
   <ul class="speed" id="speed"></ul>
   <p class="note">生成速度，單位 tok/s。各次的量化、context、任務與推論引擎都不同，是當時的實測紀錄，不是同條件排名。</p>
   <div class="lesson"><h3>跑分漂亮，不代表 Agent 做事快</h3>
@@ -232,7 +232,7 @@ footer .go a{display:inline-flex;align-items:center;min-height:48px;padding:0 22
 <section class="band" id="games"><div class="in">
   <h2>颱風天，也能做出一款塔防</h2>
   <div class="duo">
-    <div><img class="shot" src="images/garden.jpg" alt="低多邊形花園裡的植物防線"><h3>花園守衛戰</h3><p>ChatGPT 5.6 Sol 剛能用，就趁熱做了這款 3D 遊戲。五路防線、三波殭屍，最後還有 Boss。<a href="https://bowwowxx.github.io/plant-game/">線上玩</a>　<a href="garden.html">看怎麼玩</a></p></div>
+    <div><img class="shot" src="images/garden.jpg" alt="低多邊形花園裡的植物防線"><h3>花園守衛戰</h3><p>2026 年 7 月，ChatGPT 5.6 Sol 剛能用，就趁熱做了這款 3D 遊戲。五路防線、三波殭屍，最後還有 Boss。<a href="https://bowwowxx.github.io/plant-game/">線上玩</a>　<a href="garden.html">看怎麼玩</a></p></div>
     <div><img class="shot" src="images/tree.jpg" alt="夜裡亮著燈的樹屋"><h3>GitHub Star Tree</h3><p>把 GitHub 專案變成一棵樹，每一顆星星都會長出一間小屋。<a href="https://tree.jummykimo.workers.dev">找找你的房子</a></p></div>
   </div>
 </div></section>
@@ -268,11 +268,11 @@ put('purse',[['dragon','小龍',63],['cat','喵喵',57],['bear','小熊',34],['f
  `<li><div class="actor" style="background-image:url(images/actor-${a}.png)"></div><span>${n}</span><div class="bar"><i style="width:${v/63*75}%"></i>${v} 元</div></li>`));
 // [模型, 說明, 長條數值, 顯示文字, 目前主力]
 put('speed',[
- ['Qwen3.8 27B','DFlash2 調校後，長輸出平均',37,'37.0'],
- ['Qwen3.8 Flash-Next 125B','PyTorch + Triton，benchmark',70.48,'70.5'],
- ['Qwen4 35B-A3B','NVFP4，Agent 實際使用平均',116.6,'116.6'],
- ['DeepSeek V4.1 Flash 763B','Q2 量化，SSD Streaming',10.46,'10.5'],
- ['Muse Glimmer 1.5 30B','目前主力，一般回覆',36,'26–36',1]
+ ['Qwen3.8 27B','2026/9，DFlash2 調校後，長輸出平均',37,'37.0'],
+ ['Qwen3.8 Flash-Next 125B','2026/10，PyTorch + Triton，benchmark',70.48,'70.5'],
+ ['Qwen4 35B-A3B','2026/12，NVFP4，Agent 實際使用平均',116.6,'116.6'],
+ ['DeepSeek V4.1 Flash 763B','2026/12，Q2 量化，SSD Streaming',10.46,'10.5'],
+ ['Muse Glimmer 1.5 30B','2026/12，目前主力，一般回覆',36,'26–36',1]
 ].map(([n,d,v,t,now])=>`<li class="${now?'now':''}"><div><strong>${n}</strong><small>${d}</small></div><div class="track"><div class="bar"><i style="width:${v/116.6*100}%;flex:none"></i>${t}</div></div></li>`));
 put('list',[
  ['<a href="more.html#alarm">小白 AI 鬧鐘</a>','手錶每天早上用不同的台詞叫你起床。','ESP32'],
