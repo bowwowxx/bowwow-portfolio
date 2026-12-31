@@ -66,9 +66,10 @@ table{border-collapse:collapse;width:100%;max-width:860px;margin-top:28px}th,td{
 .pets{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin-top:32px}.pets figure{margin:0}.pets canvas{width:100%;display:block;border-radius:16px;background:#000;image-rendering:pixelated}
 @media(max-width:600px){table{font-size:15px}th,td{padding-right:12px}}
 </style>
+<link rel="stylesheet" href="train.css">
 </head>
-<body>
-<header class="top"><nav aria-label="主選單"><div class="in"><a class="brand" href="index.html">Bowwow</a><a href="index.html#watch">回到首頁</a></div></nav></header>
+<body class="summer stickbuddy">
+<header class="top"><nav aria-label="主選單"><div class="in"><a class="brand" href="index.html">Bowwow</a><a href="index.html#stickbuddy">回到首頁</a></div></nav></header>
 <main>
 <section class="band hero"><div class="in"><div class="two"><div><h1>主人，<br>這個可以嗎？</h1><p class="lead">AI 會自己動手之後，總有幾件事想先看一眼。所以做了 Stickbuddy，一支拿在手上的實體許可鑰匙。</p><p class="lead">家裡的 bowwow agent 要跑指令、刪檔、git push 或改設定，會先停下來，跳到這個小螢幕問我，搖一搖就是拒絕。這種做法叫 Human-in-the-loop（HITL），關鍵動作要人點頭才算數。</p></div><div class="pic"><img class="shot wide" src="images/stickbuddy-ask.jpg" alt="Stickbuddy 螢幕顯示要執行的指令，下面是允許和不准兩個按鈕"></div></div></div></section>
 <section class="band "><div class="in"><div class="two"><div class="pic"><img class="shot" src="images/stickbuddy-idle.jpg" alt="Stickbuddy 待機畫面，橘色像素小狗、日期和時間"></div><div><span class="state">2026 年 7 月 17 日，燒錄成功</span><h2>把「人工核准」做成真的按鈕</h2><p class="lead">loop engineering 的規劃裡，有一關叫 Human Approval Gate。乾脆把它具象化，變成一個可以互動的實體裝置。</p><p class="lead">它用的是 M5StickS3。沒事的時候是一隻像素小狗；有事要問，會響一聲、自動亮螢幕、轉成橫的，告訴我要用什麼工具、做什麼事。</p></div></div></div></section>
@@ -77,7 +78,7 @@ table{border-collapse:collapse;width:100%;max-width:860px;margin-top:28px}th,td{
 <section class="band blue"><div class="in"><h2>45 秒沒理它，也不會卡住</h2><div class="traps"><div><h3>是它來問，不是 AI 去找它</h3><p>Stickbuddy 每秒問一次「有沒有事要我決定？」，自己不用開伺服器，也不用固定位址。</p></div><div><h3>人不在也沒關係</h3><p>45 秒沒有回應，就回到電腦上原本的確認方式，agent 不會一直等下去。</p></div><div><h3>在家、出門都能用</h3><p>家裡 Wi-Fi 和手機熱點各存一組。斷線後每 15 秒重新找，換地方不用重開機，也不用重燒。</p></div><div><h3>想省電，還有 MQTT</h3><p>除了每秒問一次，也可以改成有事才推過來。延遲更低、更省電，斷線重連也會補上。</p></div></div></div></section>
 <section class="band "><div class="in"><div class="two"><div><h2>第一次燒錄的坑</h2><p class="lead">燒錄時出現 Could not configure port，就按住正面的按鍵，再短按側邊電源鍵，螢幕變黑就是進到下載模式了，再燒一次。之後就會自動重置。</p></div><div><h2>地端 AI 生活圈</h2><p class="lead">Stickbuddy 負責問，bowwow agent 負責做，再搭配自己的 Mac 介面和 llama，都在自己的機器上跑。噗噗。</p></div></div></div></section>
 </main>
-<footer class="band end"><div class="in"><h2>可以，但是先問我</h2><p class="others"><a href="index.html">回到首頁</a><a href="portal.html">Bowwow Portal</a><a href="watch.html">手錶和露西</a><a href="tank.html">全息賽博魚缸</a><a href="deck.html">高鐵看板</a><a href="gb10.html">GB10 換模型</a><a href="town.html">AI 小鎮和競技場</a></p></div></footer>
+<footer class="band end"><div class="in"><nav class="stops" aria-label="前後站"><a href="deck.html"><small>上一站，比較新</small>高鐵看板</a><a class="next" href="garden.html"><small>下一站，再往回開</small>花園守衛戰</a></nav><h2>可以，但是先問我</h2><p class="others"><a href="index.html">回到首頁</a><a href="portal.html">Bowwow Portal</a><a href="watch.html">手錶和露西</a><a href="tank.html">全息賽博魚缸</a><a href="deck.html">高鐵看板</a><a href="gb10.html">GB10 換模型</a><a href="town.html">AI 小鎮和競技場</a></p></div></footer>
 <script>
 const PETS={"dog": {"o": "#ffa500", "d": "#844100", "x": "#844100", "idle": [["..d......d..", ".oooooooo...", ".owooowoo...", ".oooooooood.", ".ooddoooood.", ".oooooooodd.", ".oooooooo...", ".od.od.od...", ".dd.dd.dd..."], [".d......d...", ".oooooooo..d", ".owooowoo.d.", ".oooooooood.", ".ooddooooo..", ".oooooooo...", ".oooooooo...", ".od.od.od...", ".d..d..d...."]], "dizzy": [["..d......d..", ".oooooooo...", ".oxoooxoo...", ".ooooooood..", ".ooddooood..", ".oooooooo...", ".oooooooo...", ".od.od.od...", ".dd.dd.dd..."], ["..d......d..", ".oooooooo...", ".ooxoooxo...", ".ooooooood..", ".ooddooood..", ".oooooooo...", ".oooooooo...", ".od.od.od...", ".dd.dd.dd..."]]}, "cat": {"o": "#adaead", "d": "#4a494a", "x": "#4a494a", "idle": [[".d.......d..", ".dd.....dd..", ".oooooooo...", "dowooowood..", ".ooodoooo..d", "doooooooood.", ".oooooooo...", ".od.od.od...", ".dd.dd.dd..."], [".d.......d..", ".dd.....dd..", ".oooooooo..d", "dowooowood.d", ".ooodoooo.d.", "dooooooood..", ".oooooooo...", ".od.od.od...", ".d..d..d...."]], "dizzy": [[".d.......d..", ".dd.....dd..", ".oooooooo...", "doxoooxood..", ".ooodoooo...", "dooooooood..", ".oooooooo...", ".od.od.od...", ".dd.dd.dd..."], [".d.......d..", ".dd.....dd..", ".oooooooo...", "dooxoooxod..", ".ooodoooo...", "dooooooood..", ".oooooooo...", ".od.od.od...", ".dd.dd.dd..."]]}};
 const HEART=[".h.h.","hhhhh",".hhh.","..h.."],BULB=["yyy","yyy","yyy",".d.",".d."];
@@ -96,4 +97,5 @@ function draw(){document.querySelectorAll('[data-pet]').forEach((cv,i)=>{
 })}
 draw();if(!still)setInterval(()=>{step++;draw()},500);
 </script>
+<script src="train.js"></script>
 </body></html>

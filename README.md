@@ -22,5 +22,7 @@
 
 - 舊作品有進展，更新原本那一頁；全新的作品，開一頁新的，再從首頁連過去。
 - 純 HTML，不用編譯。圖片放在 `images/`。
+- 首頁是一條往回開的火車線：最新的作品排第一站，班表和季節段落都要加上。
+- 作品頁的外觀在 `train.css`，像素風景和小火車在 `train.js`。季節寫在 `<body class="winter">`，可用 winter、autumn、summer、spring、past。
 - 推到 `main`，GitHub Pages 就會自動更新網站。
 - 各專案的程式放在自己的 repo，這裡只有網站。

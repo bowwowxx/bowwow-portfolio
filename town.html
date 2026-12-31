@@ -75,8 +75,9 @@ figcaption{font-size:15px;margin-top:8px}
 .others{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:16px}.others a{min-height:44px;display:inline-flex;align-items:center}
 @media(max-width:600px){.speed li,.speed.short li{grid-template-columns:minmax(0,1fr)}.folk li{grid-template-columns:32px 4em minmax(0,1fr)}.folk strong{grid-column:3}}
 </style>
+<link rel="stylesheet" href="train.css">
 </head>
-<body>
+<body class="winter town">
 <header class="top"><nav aria-label="主選單"><div class="in"><a class="brand" href="index.html">Bowwow</a><a href="index.html#town">回到首頁</a></div></nav></header>
 <main>
 <picture><source media="(prefers-color-scheme:dark)" srcset="images/town-night.png"><img class="scene" src="images/town-day.png" alt="像素小鎮的廣場、咖啡廳和商店"></picture>
@@ -86,5 +87,6 @@ figcaption{font-size:15px;margin-top:8px}
 <section class="band"><div class="in"><h2>接下來想看的事</h2><ul class="qs"><li>小白沒錢之後，會不會自己找工作？</li><li>居民之間會不會有友情、愛情或衝突？</li><li>小鎮會不會發展出自己的文化？</li></ul><p class="lead">目前部分行為還是受系統規則和職業影響，但興趣和習慣已經開始累積。原本只想做一座可愛的像素小鎮，好像不小心開始了一場社會觀察。</p></div></section>
 <section class="band dark" id="arena"><div class="in"><div class="two"><div><span class="state">12 月 15 日，Bowwow AI Arena</span><h2>另一邊，<br>AI 開坦克對打</h2><p class="lead">兩個模型各寫一支戰車程式，開打之後就不能再問模型。這場是 GPT-6.2 Sol 對 GPT-6.3 Astra。</p><p class="lead">45 秒裡，紅方發射 108 發，藍方 107 發，全場反彈 399 次，只命中 1 次。直到第 40.25 秒，Astra 才拿下關鍵一分。</p><p class="lead">前五場 Astra 全勝，但其中四場都只差一滴血。</p></div><div class="pic"><img class="shot tall" src="images/arena-start.jpg" alt="競技場開場，紅藍兩台戰車各據一邊"></div></div></div></section>
 </main>
-<footer class="band end"><div class="in"><h2>讓它們繼續生活下去</h2><p class="others"><a href="index.html">回到首頁</a><a href="portal.html">Bowwow Portal</a><a href="watch.html">手錶和露西</a><a href="tank.html">全息賽博魚缸</a><a href="stickbuddy.html">Stickbuddy</a><a href="deck.html">高鐵看板</a><a href="gb10.html">GB10 換模型</a></p></div></footer>
+<footer class="band end"><div class="in"><nav class="stops" aria-label="前後站"><a href="tank.html"><small>上一站，比較新</small>全息賽博魚缸</a><a class="next" href="watch.html"><small>下一站，再往回開</small>手錶和露西</a></nav><h2>讓它們繼續生活下去</h2><p class="others"><a href="index.html">回到首頁</a><a href="portal.html">Bowwow Portal</a><a href="watch.html">手錶和露西</a><a href="tank.html">全息賽博魚缸</a><a href="stickbuddy.html">Stickbuddy</a><a href="deck.html">高鐵看板</a><a href="gb10.html">GB10 換模型</a></p></div></footer>
+<script src="train.js"></script>
 </body></html>

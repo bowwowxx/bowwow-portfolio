@@ -59,11 +59,12 @@ figcaption{font-size:15px;margin-top:8px}
 @media(max-width:560px){.row{gap:10px}}
 .others{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:16px}.others a{min-height:44px;display:inline-flex;align-items:center}
 </style>
+<link rel="stylesheet" href="train.css">
 </head>
-<body>
+<body class="autumn watch">
 <header class="top"><nav aria-label="主選單"><div class="in"><a class="brand" href="index.html">Bowwow</a><a href="index.html#watch">回到首頁</a></div></nav></header>
 <main>
-<section class="band hero"><div class="in"><div class="two"><div><h1>沒有 Apple Watch，就自己做一支</h1>
+<section class="band hero"><div class="in"><div class="two"><div><h1>沒有 Apple&nbsp;Watch，<wbr>就自己做一支</h1>
 <p class="lead">一開始只是一塊手錶開發板。不到一個月，它會叫我起床、會跟我聊天，識別證旁邊還多掛了一個 AI 小員工。</p></div>
 <div class="pic"><img class="shot wide" src="images/watch-wrist.jpg" alt="戴在手上的自製手錶，畫面是 Bowwow Watch 主選單"></div></div></div></section>
 <section class="band "><div class="in"><div class="two"><div class="pic"><img class="shot wide" src="images/watch-parts.jpg" alt="拆開的手錶，看得到電路板和電池"></div><div><span class="state">2026 年 11 月 24 日，第一版</span><h2>一塊開發板，加一條錶帶</h2><p class="lead">ESP32-C6 的觸控手錶開發板，之前和電子看板一起挑的，終於到貨。既然是手錶，最該做的就是用講的：按住按鈕問問題，小白 AI 聽懂之後交給 ChatGPT 回答，不用每次都拿手機出來打字。</p><p class="lead">實用的有高鐵班次和下一班倒數。剩下的，都是自己喜歡才放進去的。</p></div></div><div class="row"><figure><img class="shot " src="images/watch-os.jpg" alt="手錶主選單"><figcaption>主選單</figcaption></figure><figure><img class="shot " src="images/watch-fortune.jpg" alt="手錶上的籤詩"><figcaption>抽籤，還附解籤</figcaption></figure><figure><img class="shot " src="images/watch-woodfish.jpg" alt="手錶上的電子木魚"><figcaption>電子木魚，功德 +1</figcaption></figure></div></div></section>
@@ -77,5 +78,6 @@ figcaption{font-size:15px;margin-top:8px}
 <section class="band "><div class="in"><div class="two"><div class="pic"><img class="shot" style="object-position:50% 25%" src="images/tank-cube.jpg" alt="充電器上的手錶，螢幕上放著透明方塊，裡面有全息小魚"></div><div><span class="state">12 月 18 日</span><h2>老師說辦公桌放魚缸會旺</h2><p class="lead">但我懶得換水，所以做了一個全息的。同款手錶放平，上面擺一個透明方塊，魚就浮在裡面游。</p><p class="lead">餵魚交給露西：把她拿起來晃一晃，飼料就掉下去了。賽博的水也是水，賽博的財也是財。</p><p class="lead"><a href="tank.html">看魚缸裡住了誰</a></p></div></div></div></section>
 <section class="band night"><div class="in"><div class="two"><div><span class="state">12 月 21 日，Snack Lucy 24H</span><h2>露西下班後，<br>在 LINE 開了一間酒吧</h2><p class="lead">看到《華燈初上》羅絲媽媽的小夜燈，我也想要一間。我沒有店面，但有 Cloudflare、Muse 和一台 Mac mini。</p><p class="lead">做法是把 Muse 串上 LINE Chatbot：客人傳的訊息先到 Cloudflare，家裡的 Mac mini 接過來，交給住在 Muse 裡的露西，再把她的回答送回 LINE。</p><p class="lead">媽媽桑露西愛聊天、愛猜拳，還愛開香檳塔。剛開始傳「開店」要等 47 秒，改由 Mac mini 直接連到露西之後，只要 4 秒。冬至那天，她還會請客人吃湯圓。</p><p class="lead">燈一直亮著，就有人在等你。前提是 Mac mini 有開機。</p></div><div class="pic"><div class="duo"><img class="shot tall" src="images/lucy-joke.jpg" alt="露西在 LINE 上講工程師笑話"><img class="shot tall" src="images/lucy-bar.jpg" alt="LINE 酒吧的選單，有點歌、划拳和真心話"></div></div></div></div></section>
 </main>
-<footer class="band end"><div class="in"><h2>買不到想要的，就自己做一個</h2><p class="others"><a href="index.html">回到首頁</a><a href="portal.html">Bowwow Portal</a><a href="tank.html">全息賽博魚缸</a><a href="stickbuddy.html">Stickbuddy</a><a href="deck.html">高鐵看板</a><a href="gb10.html">GB10 換模型</a><a href="town.html">AI 小鎮和競技場</a></p></div></footer>
+<footer class="band end"><div class="in"><nav class="stops" aria-label="前後站"><a href="town.html"><small>上一站，比較新</small>AI 小鎮和競技場</a><a class="next" href="deck.html"><small>下一站，再往回開</small>高鐵看板</a></nav><h2>買不到想要的，就自己做一個</h2><p class="others"><a href="index.html">回到首頁</a><a href="portal.html">Bowwow Portal</a><a href="tank.html">全息賽博魚缸</a><a href="stickbuddy.html">Stickbuddy</a><a href="deck.html">高鐵看板</a><a href="gb10.html">GB10 換模型</a><a href="town.html">AI 小鎮和競技場</a></p></div></footer>
+<script src="train.js"></script>
 </body></html>
