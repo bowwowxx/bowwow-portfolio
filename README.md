@@ -7,6 +7,7 @@
 | 頁面 | 內容 |
 |---|---|
 | [首頁](https://bowwow.tips/) | 現在在玩什麼 |
+| [喵米輸入法](https://bowwow.tips/miaomi.html) | 自己的嘸蝦米輸入法，Mac 和 Windows 都能用，選字窗旁邊住了一隻貓娘 |
 | [手錶和露西](https://bowwow.tips/watch.html) | ESP32 AI 手錶、掛在識別證旁的 AI 小員工 |
 | [全息賽博魚缸](https://bowwow.tips/tank.html) | 不用換水的魚缸，還有一隻愛躺著的白海豹，和搬進方塊的初音 |
 | [Stickbuddy](https://bowwow.tips/stickbuddy.html) | AI 要動手之前，先跳到小螢幕問我，搖一搖就是拒絕。Human-in-the-loop（HITL） |

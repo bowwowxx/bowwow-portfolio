@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>喵米輸入法 - 小白的 Bowwow 實驗室</title>
+<meta name="description" content="2027 新年第一天，開源自己的嘸蝦米輸入法，選字窗旁邊住了一隻貓娘。Mac 和 Windows 都能用。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="小白的 Bowwow 實驗室">
+<meta property="og:title" content="喵米輸入法 - 小白的 Bowwow 實驗室">
+<meta property="og:description" content="2027 新年第一天，開源自己的嘸蝦米輸入法，選字窗旁邊住了一隻貓娘。Mac 和 Windows 都能用。">
+<meta property="og:url" content="https://bowwow.tips/miaomi.html">
+<meta property="og:image" content="https://bowwow.tips/images/miaomi-mascot.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="images/miaomi-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400;500;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#fffaf0,#16211f);--ink:light-dark(#2b2a26,#f3eddc);--soft:light-dark(#625e53,#b9b7a6);
+ --line:light-dark(#dfd5bd,#34443f);--green:light-dark(#3f7f52,#23483a);--roof:light-dark(#c4452f,#f0836a);
+ --pink:light-dark(#f8d3cf,#4b2b32);--blue:light-dark(#234a63,#10283a)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Chiron GoRound TC","Noto Sans TC","PingFang TC",sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible{outline:3px solid var(--roof);outline-offset:3px}
+h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}
+h1,h2{font-weight:800;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,52px)}
+h1 span{display:inline-block;white-space:pre}
+h2{font-size:clamp(30px,4.2vw,46px)}
+h3{font-size:20px;font-weight:800}
+.band{padding:clamp(44px,6vw,88px) max(5vw,16px)}
+.in{max-width:1180px;margin:auto}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.lead{margin-top:16px;max-width:34em}
+.state{display:inline-block;margin-bottom:12px;font-size:15px;font-weight:500}
+.note{font-size:14px;color:var(--soft);margin-top:18px}
+
+.top{background:var(--green);color:#fff8e6}
+nav{padding:8px max(5vw,16px)}
+nav .in{display:flex;flex-wrap:wrap;align-items:center;gap:0 24px}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+nav a:hover{text-decoration:underline}
+nav .brand{font-weight:800;font-size:21px;margin-right:auto}
+.hero{background:var(--pink)}.hero h1{margin-bottom:18px}
+.shot{width:100%;border-radius:16px;object-fit:cover;aspect-ratio:4/5}
+.wide{aspect-ratio:4/3}.tall{aspect-ratio:auto}
+.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:clamp(28px,4vw,48px)}.row figure{margin:0}.row .shot{aspect-ratio:1}
+figcaption{font-size:15px;margin-top:8px}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+.gold{background:light-dark(#fbe3a6,#3c2d14)}.blue{background:var(--blue);color:#f4f1e4}.night{background:#262a55;color:#f4eedd}
+.traps{margin-top:32px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px clamp(28px,5vw,72px)}.traps p{margin-top:8px}
+.end{background:var(--green);color:#fff8e6}
+@media(max-width:820px){.two,.traps{grid-template-columns:minmax(0,1fr)}.two .pic{order:-1}}
+@media(max-width:560px){.row{gap:10px}}
+.others{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:16px}.others a{min-height:44px;display:inline-flex;align-items:center}
+.px{image-rendering:pixelated;background:#000}.row .px{aspect-ratio:1;object-fit:contain}
+video.shot{background:#000;max-height:640px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px 28px;margin-top:30px}.facts div{display:flex;flex-direction:column-reverse;justify-content:flex-end}.facts dd{font-size:24px;font-weight:800;line-height:1.3}.facts dt{font-size:15px}
+table{border-collapse:collapse;width:100%;max-width:860px;margin-top:28px}th,td{padding:10px 18px 10px 0;text-align:left;vertical-align:top;border-bottom:1px solid color-mix(in srgb,currentColor 25%,transparent)}th{font-weight:800;white-space:nowrap}
+.blue .note,.night .note{color:#c3d2d8}
+.pets{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin-top:32px}.pets figure{margin:0}.pets canvas{width:100%;display:block;border-radius:16px;background:#000;image-rendering:pixelated}
+@media(max-width:600px){table{font-size:15px}th,td{padding-right:12px}}
+.night a{color:inherit}.scene{width:100%;height:auto;border-radius:16px}
+.cast{list-style:none;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px;margin-top:32px}.cast img{width:100%;height:auto}.cast h3{margin-top:4px}.cast p{font-size:15px}
+.crowd{margin:36px 0 0;max-width:800px}
+.duo figure{margin:0}.wideduo{gap:clamp(18px,3vw,36px);margin-top:32px}
+@media(max-width:820px){.cast{grid-template-columns:repeat(3,minmax(0,1fr))}.wideduo{grid-template-columns:minmax(0,1fr)}}
+.pic .art{width:100%;height:auto;border-radius:12px}.art.full{width:100%;height:auto;border-radius:12px;margin-top:32px}
+.get{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.get a{min-height:48px;padding:8px 22px;display:inline-flex;align-items:center;border-radius:8px;background:#1d2452;color:#fff;font-weight:800;text-decoration:none}.get a:hover{text-decoration:underline}
+.scroll{overflow-x:auto}code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.95em}
+</style>
+<link rel="stylesheet" href="train.css">
+</head>
+<body class="winter miaomi">
+<header class="top"><nav aria-label="主選單"><div class="in"><a class="brand" href="index.html">Bowwow</a><a href="index.html#miaomi">回到首頁</a></div></nav></header>
+<main>
+<section class="band night"><div class="in"><div class="two"><div><span class="state">2027 年的第一天・今年的第一個開源</span><h1>自己的輸入法，<br>旁邊住了一隻貓</h1><p class="lead">想寫一個自己的嘸蝦米輸入法，名字叫喵米。新年第一天，Mac 版和 Windows 版一起開源。</p><p class="lead">候選字只照字表的順序，不聯想、不猜字、不學習，同樣的碼永遠出同樣的字。輸入法本身不連網，也不記錄打了什麼。</p></div><div class="pic"><img class="art" src="images/miaomi-candidates.png" width="840" height="380" alt="打字時跳出選字窗，旁邊的貓娘正在敲鍵盤"></div></div></div></section>
+<section class="band "><div class="in"><span class="state">2026 年 12 月 28 日・第一版</span><h2>先減，再加</h2><p class="lead">以開源專案 OhMyBias 為基礎改作。先拿掉速成、日文這些用不到的，程式從 6,630 行減到 6,313 行，再把遇到的 bug 修好，才開始加新功能。</p><div class="scroll"><table><thead><tr><th>遇到的狀況</th><th>修好之後</th></tr></thead><tbody><tr><td>字表太大，會對到錯字</td><td>換了新的字表格式，不會再對錯</td></tr><tr><td>多字詞和組合 emoji 被拆成好幾個候選</td><td>一個詞就是一個候選</td></tr><tr><td>重新匯入字表，顯示成功，用的卻還是舊的</td><td>匯入馬上生效，失敗就保留原本的</td></tr></tbody></table></div><p class="note">後來的 0.8 版又減了一次，設定只留「輸入、外觀、關於」三頁。</p></div></section>
+<section class="band gold"><div class="in"><h2>連打會歡呼，不理她會睡著</h2><p class="lead">貓娘是用 Muse 畫的，銀髮紫眼。2.5 秒內連打 6 次，她就會舉手。</p><img class="art full" src="images/miaomi-mascot.png" width="1280" height="380" alt="貓娘的四種狀態：待機、打字、連打、睡著"></div></section>
+<section class="band hero"><div class="in"><div class="two"><div class="pic"><img class="art" src="images/miaomi-coach.png" width="840" height="380" alt="貓娘用對話泡泡說「好」打 ab 就好喔，學會之後說「好」學會了"></div><div><h2>繞遠路的時候，<br>她會教我</h2><p class="lead">同一個字有更短的碼，打完她就用泡泡說一聲。之後改用短碼，還會誇獎。</p><p class="lead">只在送字之後提示，不會改變候選字，也不會記錄是哪些字。</p></div></div></div></section>
+<section class="band "><div class="in"><div class="two"><div><span class="state">2026 年 12 月 31 日・改了一版</span><h2>打 ,,AI，<br>把句子修順</h2><p class="lead">第一版會直接替換原文，用了幾天改掉了。現在上面是舊的，下面是修好的，可以再改、再送，滿意了才複製。</p><p class="lead">在家用 GB10 跑的地端模型，出門用 Claude 或 Codex。連不到家裡的 GB10 時，不會偷偷改送雲端。</p></div><div class="pic"><img class="art" src="images/miaomi-rewrite.png" width="720" height="640" alt="修飾文句的視窗，上面是舊的文字，下面是 AI 修好的"></div></div><dl class="facts"><div><dd>4.4 秒</dd><dt>Claude</dt></div><div><dd>8.6 秒</dd><dt>GB10 地端模型</dt></div><div><dd>9.5 秒</dd><dt>Codex</dt></div></dl><p class="note">2026 年 12 月 28 日在 Mac mini 上實測，約 500 字。</p></div></section>
+<section class="band blue"><div class="in"><h2>每次都要想 commit message</h2><div class="duo wideduo"><figure><img class="scene" src="images/miaomi-commit.png" width="1000" height="524" alt="用中文寫 commit 說明，變成一行英文"><figcaption>,,CM：用中文說改了什麼，變成一行英文</figcaption></figure><figure><img class="scene" src="images/miaomi-shell.png" width="1000" height="525" alt="用中文問，得到一行 oc 指令"><figcaption>,,SH：用中文問，得到一行終端機指令</figcaption></figure></div><p class="lead">都只會貼上，不會自己執行，最後那一下 Enter 還是自己按。會改動或刪除東西的指令，會標成紅字。</p></div></section>
+<section class="band gold"><div class="in"><div class="two"><div class="pic"><img class="art" src="images/miaomi-chat.png" width="1000" height="594" alt="跟貓娘說今天看了一整天的 pod 好累，她回答主人辛苦了，先喝口水"></div><div><h2>看了一整天的 pod，<br>找她聊一下</h2><p class="lead">打 ,,SAY 就能跟她說話。她不記得上一句，也看不到檔案和螢幕，問完就算了。</p><p class="lead">用 Claude 或 Codex 的時候，天氣、店家這種會變動的事，她會上網查。</p></div></div></div></section>
+<section class="band hero"><div class="in"><div class="two"><div><span class="state">2027 年 1 月 1 日・Windows 版</span><h2>元旦，<br>貓娘搬到 Windows</h2><p class="lead">打字規則從 Mac 版翻寫成 C++，同一份字表，兩邊編譯出來的檔案完全一樣。</p><p class="lead">程式在 Mac 上寫，推上 GitHub 之後，由雲端的 Windows 主機編譯、安裝，再模擬鍵盤真的打字。全部通過，才裝到自己的筆電。</p><p class="lead">,,AI 和 ,,SAY 都有。,,SH 和 ,,CM 在 Windows 比較少用，也有很多專門的軟體，就不放了。</p></div><div class="pic"><img class="art" src="images/miaomi-windows.png" width="500" height="300" alt="Windows 筆電上的聊天視窗，來源選 GB10，貓娘回答一切都好"></div></div><dl class="facts"><div><dd>667 項</dd><dt>Mac 版自動測試</dt></div><div><dd>68 項</dd><dt>Windows 版模擬打字，64 和 32 位元都通過</dt></div><div><dd>90 項</dd><dt>Windows 版設定與小幫手</dt></div></dl></div></section>
+<section class="band " id="get"><div class="in"><h2>想用的話</h2><p class="lead">兩個版本的程式都開源在 GitHub，MIT 授權。字表有版權，喵米不附，要自己準備 <code>liu.cin</code>。</p><div class="get"><a href="https://github.com/bowwowxx/miao-mi/releases">下載 Mac 版</a><a href="https://github.com/bowwowxx/miao-mi-windows/releases">下載 Windows 版</a></div><p class="lead">Mac 要 Apple Silicon、macOS 14 以上；Windows 要 64 位元的 Windows 10（1809 以後）或 11。</p><p class="note">兩個安裝檔都沒有付費簽章，第一次會被系統擋下，放行的方法寫在說明裡：<a href="https://github.com/bowwowxx/miao-mi">Mac 版</a>、<a href="https://github.com/bowwowxx/miao-mi-windows">Windows 版</a>。打字規則衍生自 plateaukao 的 <a href="https://github.com/plateaukao/ohmybias">OhMyBias</a>（MIT），謝謝原作者。</p></div></section>
+</main>
+<footer class="band end"><div class="in"><nav class="stops" aria-label="前後站"><a class="next" href="portal.html"><small>下一站，再往回開</small>Bowwow Portal</a></nav><h2>今天也要好好打字</h2><p class="others"><a href="index.html">回到首頁</a><a href="portal.html">Bowwow Portal</a><a href="tank.html">全息賽博魚缸</a><a href="watch.html">手錶和露西</a><a href="stickbuddy.html">Stickbuddy</a><a href="deck.html">高鐵看板</a><a href="gb10.html">GB10 換模型</a><a href="town.html">AI 小鎮和競技場</a></p></div></footer>
+<script src="train.js"></script>
+</body></html>
